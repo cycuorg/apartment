@@ -12,6 +12,8 @@
 
 
 
+
+
 <p>有關公寓大廈的管理相關議題</p>
 <h2>Features</h2>
 
@@ -28,8 +30,12 @@
 
 
 
+
+
 <p>Edit and generate static site.</p>
 <h1>法條</h1>
+
+
 
 
 <p><a href="/downloads/公寓大廈管理條例.pdf">公寓大廈管理條例.pdf</a> (<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118">來源</a>)</p>
@@ -519,17 +525,17 @@
 <p><strong>解釋：</strong></p>
 <p><strong>在公寓大廈內合法經營餐飲、瓦斯、電焊或其他危險營業，或存放易燃、爆炸性物品的住戶，依法必須投保公共意外責任保險</strong>。</p>
 <p>若因該營業增加其他住戶的火災保險費，還必須補償差額。</p>
-<p>如果經催告七日仍不投保，管委會應代為投保，相關費用由該住戶負擔。</p>
+<p><strong>如果經催告七日仍不投保，管委會應代為投保，相關費用由該住戶負擔</strong>。</p>
 <p><strong>實務建議：</strong></p>
-<p>對於有餐飲、瓦斯、焊接等高風險活動的社區空間，管委會應定期確認保險及消防安全文件。</p>
+<p><strong>對於有餐飲、瓦斯、焊接等高風險活動的社區空間，管委會應定期確認保險及消防安全文件</strong>。</p>
 <h4><strong>第18條：公共基金的設立及管理</strong></h4>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>社區應設置公共基金，來源包括：</p>
 <ol>
 <li>建商依法提列的基金。</li>
 <li>住戶依區權會決議繳納的款項。</li>
 <li>基金孳息。</li>
-<li>其他合法收入。</li>
+<li><strong>其他合法收入</strong>。</li>
 </ol>
 <p>公共基金應存入專戶，不能當成主委或財委的私人資金。</p>
 <p>其用途應依區權會決議辦理。</p>
@@ -544,35 +550,35 @@
 </ul>
 <p>並且定期公開帳戶餘額。</p>
 <h4><strong>第19條：公共基金不能隨個人任意處分</strong></h4>
-<p><strong>白話解釋：</strong></p>
-<p>公共基金的權利隨房屋所有權移轉，不是住戶個人可以獨立拿走的財產。</p>
-<p>房屋出售時，不能要求管委會將該戶過去繳納的公共基金退還給原屋主。</p>
+<p><strong>解釋：</strong></p>
+<p><strong>公共基金的權利隨房屋所有權移轉，不是住戶個人可以獨立拿走的財產</strong>。</p>
+<p><strong>房屋出售時，不能要求管委會將該戶過去繳納的公共基金退還給原屋主</strong>。</p>
 <p><strong>實際例子：</strong></p>
 <p>住戶甲出售房屋，不能主張自己過去繳了十萬元管理基金，就要求管委會退還十萬元。</p>
 <h4><strong>第20條：管委會必須公開帳目並移交資料</strong></h4>
 <p>這一條是保障住戶財務知情權的核心規定。</p>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>管委會必須定期公告：</p>
 <ul>
-<li>公共基金收入。</li>
-<li>管理費收入。</li>
-<li>公共基金支出。</li>
-<li>各項費用用途。</li>
-<li>資金保管及運用情況。</li>
+<li><strong>公共基金收入</strong>。</li>
+<li><strong>管理費收入</strong>。</li>
+<li><strong>公共基金支出</strong>。</li>
+<li><strong>各項費用用途</strong>。</li>
+<li><strong>資金保管及運用情況</strong>。</li>
 </ul>
 <p>管委會改選時，必須移交：</p>
 <ul>
-<li>財務帳冊。</li>
-<li>會計憑證。</li>
-<li>財務報表。</li>
-<li>銀行存摺及帳戶資料。</li>
-<li>印鑑。</li>
-<li>基金餘額。</li>
+<li><strong>財務帳冊</strong>。</li>
+<li><strong>會計憑證</strong>。</li>
+<li><strong>財務報表</strong>。</li>
+<li><strong>銀行存摺及帳戶資料</strong>。</li>
+<li><strong>印鑑</strong>。</li>
+<li><strong>基金餘額</strong>。</li>
 </ul>
 <p>拒絕公告或移交，經催告七日仍不履行，可以向主管機關申訴或向法院請求處理。</p>
 <p><strong>建議的最低成本管理制度：</strong></p>
 <p>每月公開一張簡明財務報表：</p>
-<table>
+<table border="1">
 <thead>
 <tr>
 <th>項目</th>
@@ -612,20 +618,20 @@
 </table>
 <p>以上是示意數字，實際應依銀行流水帳及憑證核實。</p>
 <h4><strong>第21條：積欠管理費可以依法追討</strong></h4>
-<p><strong>白話解釋：</strong></p>
-<p>住戶積欠公共基金、管理費或其他依法應負擔的費用，逾兩期或達相當金額，經合理期間催告仍不繳納，管委會可以向法院請求給付本金及遲延利息。</p>
+<p><strong>解釋：</strong></p>
+<p><strong>住戶積欠公共基金、管理費或其他依法應負擔的費用，逾兩期或達相當金額，經合理期間催告仍不繳納，管委會可以向法院請求給付本金及遲延利息</strong>。</p>
 <p><strong>重要觀念：</strong></p>
 <p>欠繳管理費，不代表管委會可以任意停水、停電、停用電梯或禁止住戶進出。</p>
 <p>合法的方式是：</p>
 <ol>
 <li>查明欠費。</li>
 <li>核對規約及區權會決議。</li>
-<li>發出書面催告。</li>
+<li><strong>發出書面催告</strong>。</li>
 <li>必要時提起訴訟。</li>
 <li>取得執行名義後依法強制執行。</li>
 </ol>
 <h4><strong>第22條：嚴重違規者可以訴請強制遷離</strong></h4>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>這是非常嚴重的法律手段，並不是管委會可以自行將住戶趕出去。</p>
 <p>法律列出三類情形：</p>
 <ol>
@@ -633,45 +639,45 @@
 <li>違法經主管機關處罰後仍不改善或繼續違規。</li>
 <li>其他違反法律或規約，情節重大者。</li>
 </ol>
-<p>必須先促請改善，三個月內仍未改善，並依區權會決議，向法院起訴。</p>
-<p>如果違規者本身就是所有權人，還可能涉及法院判決其出讓所有權及基地持分。</p>
+<p><strong>必須先促請改善，三個月內仍未改善，並依區權會決議，向法院起訴</strong>。</p>
+<p><strong>如果違規者本身就是所有權人，還可能涉及法院判決其出讓所有權及基地持分</strong>。</p>
 <p><strong>實務提醒：</strong></p>
 <p>一般的鄰居爭吵、一次噪音事件或短期欠費，並不能直接適用強制遷離。</p>
 <h4><strong>第23條：規約是社區共同生活的基本憲章</strong></h4>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>社區可以透過規約制定共同生活規則。</p>
 <p>規約可以規定：</p>
 <ul>
 <li>專有及共用部分範圍。</li>
 <li>約定專用及約定共用部分。</li>
 <li>公共空間使用方式。</li>
-<li>寵物飼養限制。</li>
+<li><strong>寵物飼養限制</strong>。</li>
 <li>違規處理方式。</li>
 <li>財務監督制度。</li>
 <li>特殊表決門檻。</li>
 <li>社區糾紛協調程序。</li>
 </ul>
-<p>特別是法律列出的七類事項，如果沒有載明在規約中，原則上不生效力。</p>
+<p><strong>特別是法律列出的七類事項，如果沒有載明在規約中，原則上不生效力</strong>。</p>
 <p><strong>建議：</strong></p>
 <p>不要只使用建商交屋時提供的舊規約。</p>
 <p>應依社區實際情況，建立現代化規約，尤其應納入：</p>
 <ol>
-<li>二手菸及異味處理。</li>
-<li>寵物管理。</li>
-<li>裝潢及施工時間。</li>
-<li>公共空間使用。</li>
-<li>監視器及個資保護。</li>
-<li>管委會財務公開。</li>
-<li>緊急維修授權。</li>
-<li>管理費催繳程序。</li>
-<li>爭議調解程序。</li>
+<li><strong>二手菸及異味處理</strong>。</li>
+<li><strong>寵物管理</strong>。</li>
+<li><strong>裝潢及施工時間</strong>。</li>
+<li><strong>公共空間使用</strong>。</li>
+<li><strong>監視器及個資保護</strong>。</li>
+<li><strong>管委會財務公開</strong>。</li>
+<li><strong>緊急維修授權</strong>。</li>
+<li><strong>管理費催繳程序</strong>。</li>
+<li><strong>爭議調解程序</strong>。</li>
 </ol>
 <p>但規約不能違反法律，也不能任意侵害住戶基本權利。</p>
 <h4><strong>第24條：房屋換屋主，原有規約義務仍然存在</strong></h4>
-<p><strong>白話解釋：</strong></p>
-<p>買房的人在購買前，應該要求管委會提供規約、會議紀錄、基金及相關資料。</p>
+<p><strong>解釋：</strong></p>
+<p><strong>買房的人在購買前，應該要求管委會提供規約、會議紀錄、基金及相關資料</strong>。</p>
 <p>房屋完成移轉後，新屋主仍應遵守原有合法規約及相關權利義務。</p>
-<p>租客或其他無權占有人，也不能以自己不是屋主為理由，完全不遵守住戶義務。</p>
+<p><strong>租客或其他無權占有人，也不能以自己不是屋主為理由，完全不遵守住戶義務</strong>。</p>
 <p><strong>買房前特別注意：</strong></p>
 <ul>
 <li>有沒有積欠管理費？</li>
@@ -689,7 +695,7 @@
 <p>每年至少召開一次定期會議。</p>
 <p>遇到重大事故需要立即處理，或達到法定比例的區分所有權人書面請求時，應召開臨時會議。</p>
 <p><strong>實際例子：</strong></p>
-<p>社區電梯需要全面更新，或公共基金出現重大財務問題，就可以召開臨時區權會討論。</p>
+<p><strong>社區電梯需要全面更新，或公共基金出現重大財務問題，就可以召開臨時區權會討論</strong>。</p>
 <p>召集人應依法產生，不能由任何住戶自行宣布召開就當成合法會議。</p>
 <h4><strong>第26條：住宅與商場混合社區的分別管理</strong></h4>
 <p>如果一個大型社區同時有住宅、辦公室及商場，而且建築物出入口相互獨立，法律允許符合條件的辦公、商場部分，在完成法定同意及規約或區權會程序後，成立自己的管理委員會。</p>
@@ -697,19 +703,19 @@
 <p>大型社區一樓商場與樓上住宅的出入口完全不同，商場可能有不同的營業時間、清潔需求及管理成本。</p>
 <p>法律允許在符合條件時分別管理，但必須明確處理公共基金、公共設施及費用分擔問題。</p>
 <h4><strong>第27條：表決權及委託出席</strong></h4>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>每一個專有部分原則上有一個表決權。</p>
 <p>數人共同擁有一戶，應推派一人行使表決權。</p>
-<p>此外，為避免單一大戶控制整個社區，法律對於持有過多戶數或過高持分者的表決權設有限制。</p>
-<p>住戶不能出席時，可以書面委託配偶、有行為能力的直系血親、其他區分所有權人或承租人代理。</p>
+<p><strong>此外，為避免單一大戶控制整個社區，法律對於持有過多戶數或過高持分者的表決權設有限制</strong>。</p>
+<p><strong>住戶不能出席時，可以書面委託配偶、有行為能力的直系血親、其他區分所有權人或承租人代理</strong>。</p>
 <p><strong>實務建議：</strong></p>
 <p>會議必須保存：</p>
 <ul>
-<li>區分所有權人名冊。</li>
-<li>出席簽到簿。</li>
-<li>委託書。</li>
-<li>表決票。</li>
-<li>表決統計結果。</li>
+<li><strong>區分所有權人名冊</strong>。</li>
+<li><strong>出席簽到簿</strong>。</li>
+<li><strong>委託書</strong>。</li>
+<li><strong>表決票</strong>。</li>
+<li><strong>表決統計結果</strong>。</li>
 </ul>
 <p>這些資料將來可能成為法院判斷會議合法性的關鍵證據。</p>
 <h4><strong>第28條：新建大樓成立管委會的義務</strong></h4>
@@ -729,20 +735,20 @@
 <p>屆期未辦理，可能依第49-1條處罰。</p>
 <p>這項規定是為了避免危險老舊大樓因無人管理，造成公共安全問題。</p>
 <h4><strong>第30條：開會通知必須合法</strong></h4>
-<p><strong>白話解釋：</strong></p>
-<p>一般區權會應在開會十日前，以書面通知全體區分所有權人。</p>
-<p>若有急迫情事，臨時會議可以公告，但公告期間不得少於二日。</p>
-<p>管理委員選舉事項，必須事先寫在開會通知中，不能突然用臨時動議提出。</p>
+<p><strong>解釋：</strong></p>
+<p><strong>一般區權會應在開會十日前，以書面通知全體區分所有權人</strong>。</p>
+<p><strong>若有急迫情事，臨時會議可以公告，但公告期間不得少於二日</strong>。</p>
+<p><strong>管理委員選舉事項，必須事先寫在開會通知中，不能突然用臨時動議提出</strong>。</p>
 <p><strong>實務建議：</strong></p>
 <p>開會通知應清楚列出：</p>
 <ul>
-<li>日期及時間。</li>
-<li>開會地點。</li>
-<li>召集人。</li>
-<li>每項討論議案。</li>
-<li>選舉事項。</li>
-<li>表決方式。</li>
-<li>代理委託規定。</li>
+<li><strong>日期及時間</strong>。</li>
+<li><strong>開會地點</strong>。</li>
+<li><strong>召集人</strong>。</li>
+<li><strong>每項討論議案</strong>。</li>
+<li><strong>選舉事項</strong>。</li>
+<li><strong>表決方式</strong>。</li>
+<li><strong>代理委託規定</strong>。</li>
 </ul>
 <h4><strong>第31條：第一次會議的表決門檻</strong></h4>
 <p>除規約另有規定外，必須同時達到：</p>
@@ -756,7 +762,7 @@
 <p>一個有30戶的社區，如果沒有特殊規約，第一次會議至少需要20戶出席，並且達到三分之二持分出席；之後還要同時符合兩種四分之三同意門檻。</p>
 <p>這是雙重門檻，不是只看人數。</p>
 <h4><strong>第32條：第一次會議沒有達到門檻，如何重新開會？</strong></h4>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>第一次會議沒有達到第31條門檻，可以針對同一議案重新召開。</p>
 <p>第二次會議的法定出席門檻降低，但仍須符合：</p>
 <ul>
@@ -766,17 +772,17 @@
 <li>出席人數過半數同意。</li>
 <li>出席持分過半數同意。</li>
 </ul>
-<p>決議紀錄送達全體區分所有權人後，住戶可以在七日內以書面表示反對。</p>
-<p>如果反對未超過全體區分所有權人及持分的半數，決議才視為成立。</p>
+<p><strong>決議紀錄送達全體區分所有權人後，住戶可以在七日內以書面表示反對</strong>。</p>
+<p><strong>如果反對未超過全體區分所有權人及持分的半數，決議才視為成立</strong>。</p>
 <p><strong>重要提醒：</strong></p>
 <p>不能把第二次會議理解成「只要三個人到場，三個人同意就可以決定整棟大樓的一切事情」。</p>
 <h4><strong>第33條：某些決議需要特定住戶同意</strong></h4>
-<p><strong>白話解釋：</strong></p>
-<p>涉及特定住戶專有權利的事項，不能只靠多數決剝奪其權利。</p>
+<p><strong>解釋：</strong></p>
+<p><strong>涉及特定住戶專有權利的事項，不能只靠多數決剝奪其權利</strong>。</p>
 <p>例如：</p>
 <ul>
 <li>將某戶專有部分改成約定共用部分，必須取得該戶所有權人同意。</li>
-<li>在屋頂設置廣告物或基地台等設備，須依法取得頂層住戶同意。</li>
+<li><strong>在屋頂設置廣告物或基地台等設備，須依法取得頂層住戶同意</strong>。</li>
 <li>在特定樓層設置類似設備，須依法取得該樓層住戶同意。</li>
 <li>變更既有約定專用部分，原則上須取得使用該部分的區分所有權人同意。</li>
 </ul>
@@ -785,15 +791,15 @@
 <h4><strong>第34條：會議紀錄必須保存及送達</strong></h4>
 <p>會議必須製作紀錄，載明：</p>
 <ul>
-<li>開會經過。</li>
-<li>討論事項。</li>
-<li>決議內容。</li>
-<li>主席簽名。</li>
+<li><strong>開會經過</strong>。</li>
+<li><strong>討論事項</strong>。</li>
+<li><strong>決議內容</strong>。</li>
+<li><strong>主席簽名</strong>。</li>
 </ul>
-<p>會後十五日內應送達各區分所有權人並公告。</p>
-<p>簽到簿及委託書也必須一併保存。</p>
+<p><strong>會後十五日內應送達各區分所有權人並公告</strong>。</p>
+<p><strong>簽到簿及委託書也必須一併保存</strong>。</p>
 <h4><strong>第35條：住戶有權查閱重要文件</strong></h4>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>利害關係人有必要時，可以要求查看或影印：</p>
 <ul>
 <li>規約。</li>
@@ -811,7 +817,7 @@
 <h4><strong>第36條：管委會的法定職務</strong></h4>
 <p>這一條詳細列出管委會應該做的工作。</p>
 <p>可以歸納為六大類：</p>
-<table>
+<table border="1">
 <thead>
 <tr>
 <th>工作類別</th>
@@ -849,11 +855,11 @@
 <p><strong>實務建議：</strong></p>
 <p>每屆管委會應製作一份年度工作清單，避免只忙著收管理費，卻忽略消防、電梯、外牆及公共設備的維護。</p>
 <h4><strong>第37條：管委會決議不得違反法律及區權會決議</strong></h4>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>管委會不能自行作出違反法律、規約或區權會決議的決定。</p>
 <p>例如，區權會已經決議公共基金只能用於特定工程，管委會就不能自行將基金挪用於無關用途。</p>
 <h4><strong>第38條：管委會可以成為訴訟當事人</strong></h4>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>管委會在法律上具有當事人能力，可以作為原告或被告。</p>
 <p>例如：</p>
 <ul>
@@ -871,12 +877,12 @@
 <h4><strong>五、第四章：管理服務人（第41條至第46條）</strong></h4>
 <p>這一章主要規範物業管理公司、管理員及專業管理服務人員的資格與責任。</p>
 <h4><strong>第41條：物業管理公司必須依法取得許可</strong></h4>
-<p>從事公寓大廈管理維護業務的公司，必須經中央主管機關許可、辦理公司登記及取得登記證，才能合法執業。</p>
+<p><strong>從事公寓大廈管理維護業務的公司，必須經中央主管機關許可、辦理公司登記及取得登記證，才能合法執業</strong>。</p>
 <p><strong>實際例子：</strong></p>
-<p>社區聘請物業管理公司時，不能只看公司廣告或報價，還應確認其是否具備合法執業資格。</p>
+<p><strong>社區聘請物業管理公司時，不能只看公司廣告或報價，還應確認其是否具備合法執業資格</strong>。</p>
 <h4><strong>第42條：管委會可以聘用專業管理公司或管理服務人員</strong></h4>
-<p>管委會、管理負責人或區權會，可以委任或僱用依法取得登記證、認可證的管理維護公司或管理服務人員。</p>
-<p><strong>白話解釋：</strong></p>
+<p><strong>管委會、管理負責人或區權會，可以委任或僱用依法取得登記證、認可證的管理維護公司或管理服務人員</strong>。</p>
+<p><strong>解釋：</strong></p>
 <p>社區不一定要自己找人管理，可以將部分工作委託專業公司。</p>
 <p>但委託不代表管委會完全不負責任。</p>
 <p>例如，物業公司沒有做好消防設備巡檢，管委會仍須依法履行其應有的監督及管理職責。</p>
@@ -911,7 +917,7 @@
 <h4><strong>第46條：管理服務業的管理辦法</strong></h4>
 <p>本條授權中央主管機關制定管理維護公司的資格、人員訓練、業務範圍、責任及其他管理辦法。</p>
 <p><strong>實際意義：</strong></p>
-<p>公寓大廈管理不是單純請一位警衛坐在管理室，而是一項涉及消防、建築、財務、機電及公共安全的專業工作。</p>
+<p><strong>公寓大廈管理不是單純請一位警衛坐在管理室，而是一項涉及消防、建築、財務、機電及公共安全的專業工作</strong>。</p>
 <p>社區應依規模和設施複雜程度，選擇適當的專業管理方式。</p>
 <h4><strong>六、第五章：罰則（第47條至第52條）</strong></h4>
 <p>這一章規定違反法律時可能面臨的行政處罰。</p>
@@ -942,53 +948,53 @@
 <li>無正當理由未履行重要管理及財務職務，且明顯影響住戶權益。</li>
 </ul>
 <p><strong>這條對一般住戶很重要：</strong></p>
-<p>主委不是只要做好自己想做的事情就可以。法律也要求管理委員履行應有的管理責任。</p>
+<p><strong>主委不是只要做好自己想做的事情就可以。法律也要求管理委員履行應有的管理責任</strong>。</p>
 <h4><strong>第49條：重大違規的處罰</strong></h4>
 <p>罰鍰為新臺幣40,000元至200,000元，並得限期改善及連續處罰。</p>
 <p>主要包括：</p>
-<table>
+<table border="1">
 <thead>
-<tr>
-<th>違規事項</th>
-<th>對應條文</th>
+<tr style="height: 14.1498px;">
+<th style="height: 14.1498px;">違規事項</th>
+<th style="height: 14.1498px;">對應條文</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>專有部分使用妨礙建築正常使用</td>
-<td>第5條</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">專有部分使用妨礙建築正常使用</td>
+<td style="height: 14px;">第5條</td>
 </tr>
-<tr>
-<td>違法變更外牆等設施</td>
-<td>第8條</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">違法變更外牆等設施</td>
+<td style="height: 14px;">第8條</td>
 </tr>
-<tr>
-<td>違反共用部分使用限制</td>
-<td>第9條</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">違反共用部分使用限制</td>
+<td style="height: 14px;">第9條</td>
 </tr>
-<tr>
-<td>擅自變更房屋使用用途</td>
-<td>第15條</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">擅自變更房屋使用用途</td>
+<td style="height: 14px;">第15條</td>
 </tr>
-<tr>
-<td>占用公共通道或破壞主要構造</td>
-<td>第16條</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">占用公共通道或破壞主要構造</td>
+<td style="height: 14px;">第16條</td>
 </tr>
-<tr>
-<td>未依法投保危險營業責任保險</td>
-<td>第17條</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">未依法投保危險營業責任保險</td>
+<td style="height: 14px;">第17條</td>
 </tr>
-<tr>
-<td>未繳納依法應繳公共基金</td>
-<td>第18條</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">未繳納依法應繳公共基金</td>
+<td style="height: 14px;">第18條</td>
 </tr>
-<tr>
-<td>管委會不公開帳目或拒絕移交</td>
-<td>第20條</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">管委會不公開帳目或拒絕移交</td>
+<td style="height: 14px;">第20條</td>
 </tr>
-<tr>
-<td>建商違反公共設施移交義務</td>
-<td>第57、58條</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">建商違反公共設施移交義務</td>
+<td style="height: 14px;">第57、58條</td>
 </tr>
 </tbody>
 </table>
@@ -1021,7 +1027,7 @@
 <li>多棟住宅共同使用管理中心。</li>
 </ul>
 <h4><strong>第54條：法律規定的催告原則上應採書面</strong></h4>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>如果法律要求管委會催告住戶或相關人員履行義務，應以書面方式進行。</p>
 <p>不能只在電梯裡口頭說一聲，就認為已經完成法定催告。</p>
 <p>建議採用：</p>
@@ -1037,7 +1043,7 @@
 <p><strong>實際意義：</strong></p>
 <p>不能因為大樓是民國70年代、80年代甚至更早興建，就認為不必成立管委會或不受管理條例規範。</p>
 <h4><strong>第56條：建商必須提出完整建築圖說及規約草約</strong></h4>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>建商在申請建造執照時，就應提供：</p>
 <ul>
 <li>專有部分圖說。</li>
@@ -1101,7 +1107,7 @@
 <li>管委會通知或催告資料。</li>
 </ul>
 <h4><strong>第59-1條：政府可以成立公寓大廈爭議調處委員會</strong></h4>
-<p><strong>白話解釋：</strong></p>
+<p><strong>解釋：</strong></p>
 <p>住戶發生糾紛時，不一定要立即打官司。</p>
 <p>地方政府可以聘請專家、學者、建築師、律師及相關主管人員，組成公寓大廈爭議事件調處委員會。</p>
 <p>這是一種較低成本的爭議處理途徑。</p>
@@ -1206,7 +1212,7 @@
 <p>如果召集程序或決議方法違反法律或規約，可以依公寓大廈管理條例第1條第2項，適用民法第56條的相關規定，請求法院撤銷決議。</p>
 <p>但如果會議是由根本沒有召集權的人召開，可能涉及會議決議不存在，而不只是一般的程序瑕疵。</p>
 <p><strong>這個區別非常重要：</strong></p>
-<table>
+<table border="1">
 <thead>
 <tr>
 <th>情況</th>
@@ -1287,7 +1293,7 @@
 <p>法院強調，區權會訂定及修改規約，原則上屬於私法自治範圍；但仍須遵守強制及禁止規定，不得違反公共秩序及善良風俗。</p>
 <p>這說明停車空間、管理費及約定專用權利的變動，應該先檢查原規約、區權會決議及法律程序。</p>
 <h4><strong>十、從這些判決整理出來的十個重要法律原則</strong></h4>
-<table>
+<table border="1">
 <thead>
 <tr>
 <th>編號</th>
@@ -1352,9 +1358,6 @@
 <p>前面是法律條文及司法實務，這一部分則是把法律真正應用到一般家庭的生活環境。</p>
 <p>我認為，一個好的公寓大廈管理制度，不應該等到住戶打官司才開始運作，而應該在問題發生以前，就設計好一套成本低、容易執行、可以留下紀錄的管理機制。</p>
 <h4><strong>1. 二手菸及鄰居抽菸問題</strong></h4>
-<p><a href="https://images.openai.com/static-rsc-4/8lxoroB7aldtqkekh9y0Ca2U2xF8wDnk6zWnLzu1-pTewUa2DAhmneBF4x4mE28kABPEP2087PvHlGUHD32B-loyqFlWE9FmZhAt6OqG3HVqLtZQ4jwUN2rdEjWOhJM8RyG4OFJ5XUC-M2GVGTnlqH4u_FnLpvddyX7Eh6eAwmU?purpose=inline">Czytelnik: dość palenia na balkonach</a></p>
-<p><a href="https://images.openai.com/static-rsc-4/NaHCGWjPJR9I0XMrgYhBwvoQTbLXmnrkjSo4rgOH3yBmmvkkTglfGFP-KcWbu7u5ajo6hjkqwwqEFGEkzB2eCteZnq9rJ_CGO9LmUjyo9zf6vvpbsmSR-IX4znKOjxW4ffyxMz3wrAshAjzuDGR_XJirYhiHXEgUYJwmebTFIco?purpose=inline">Air Purifiers for Bedroom, KOIOS H13 HEPA Air Purifiers for Home Pets,</a></p>
-<p><a href="https://images.openai.com/static-rsc-4/B87a-CFqwpIXGPVVa2j1q-y49B8vhgv1b4lW8h72kzJArAq3xFeMIMUcmm5lWkqcOLsmGi35F047WB-2ws312o8opwGTv-_zbSubh6bY_SMWWJ9jzqbxZ7EipKr0dyb69_UKkTBYO6giu1UGijGmvN4ORknmYIh9nfmfM3Fykb4?purpose=inline">D型隔音條 門縫檔 防灰塵門檔 冷氣防漏條 門底密封條 門縫密封條 門窗密封條 隔音條 防蟲門縫擋 門擋條 | 蝦皮購物</a></p>
 <p>這是現代高密度住宅非常值得重視的問題。</p>
 <p><strong>法律依據：第5條、第6條、第16條及民法第184條、第793條等相關規定。</strong></p>
 <p>建議採取四個層次：</p>
@@ -1379,12 +1382,8 @@
 </ul>
 <p>第四層：正式法律處理。</p>
 <p>如果持續受到二手菸侵害，可以要求管委會協調，向地方主管機關反映，必要時依民法相關規定請求停止侵害。</p>
-<p>**特別提醒：**空氣清淨機可以降低部分室內污染物，但不能取代污染源管理。HEPA濾網主要處理粒狀污染物，活性碳則有助於吸附部分氣體及異味，兩者不能完全取代源頭禁菸及建築氣密改善。</p>
+<p>特別提醒：空氣清淨機可以降低部分室內污染物，但不能取代污染源管理。HEPA濾網主要處理粒狀污染物，活性碳則有助於吸附部分氣體及異味，兩者不能完全取代源頭禁菸及建築氣密改善。</p>
 <h4><strong>2. 樓上漏水、樓下受害</strong></h4>
-<p><a href="https://images.openai.com/static-rsc-4/73t7WVwkbIIvpnnyaFTfrGAxKigBFxSD1m5s7lI-O_VceWG7sIHk5O8baDZvUxbkBtBbQgfvACCJppO4pmh4r4ExRAjYY9NYZ-g9wxKmJqw1EmhM5Uit5Swiao0OLmh_9oNos56FhM0rjK8UvaVvhK-Ra9ugcR2EHXgvJshoAq4?purpose=inline">房子漏水怎麼辦？中古屋、預售屋與老屋漏水的求償與修繕指南 | 樂屋網房產新聞</a></p>
-<p><a href="https://images.openai.com/static-rsc-4/5_y-T13GxbJsbIoQySbqIv9SmNFfL9S79yuqdrge5QigbItlBWxWshXT_peTJ0GyMAelh_Ek7mzKUealhDhNF1S4jhNSzWBFTCVSujke0r9DKMEiCMJSYMGHCASv6Q1D65HMDegnb2zdqlBFjKQ9CDtZTtn5LWO3uSFj5l-qpWM?purpose=inline">Ремонт крыши 🔨 многоквартирного дома в Москве - выгодная цена в сервисе Myguru</a></p>
-<p><a href="https://images.openai.com/static-rsc-4/LM66IvaqnppmNiBJ2C1HZblzoIWHTeYBc0dSE4zjlw3OmILa6ohmQ-C0fnrRvXqEsDAyrST2RhbxkWVXZwj2ODEJLmaHpOkQoq03h09DvPzHSWMsoFQ_gc2ZyFfKYsqJVb1td3En1rhBCJy389w-_y0CQ7Q68xt_XiqEZTCRJbU?purpose=inline">Underground Water Leak Detection - Qatco</a></p>
-<p>11</p>
 <p>法律依據：第6條、第10條、第11條、第12條。</p>
 <p>建議建立標準流程：</p>
 <ol>
@@ -1398,8 +1397,6 @@
 </ol>
 <p>不要在沒有鑑定的情況下，直接認定樓上住戶必須負責。</p>
 <h4><strong>3. 公共走廊堆放鞋櫃、雜物</strong></h4>
-<p><a href="https://images.openai.com/static-rsc-4/kQW0mh4lUsJhmpmffSUVl1YUZre27bSYfL3FpqUJEvbDdSmTXPnE6p79O9bGMn8pl3D7-BaGKxEcYUPVEEvUCPh9bqJ0a6OFoZtFPDt_RsUZBxtKC3saGJzchmsC3m8EHIj1V5tMlVTtlqhv8rden2eXG4dBWZXRBVcdV2Q2J3c?purpose=inline">惡鄰居樓梯間堆滿雜物！她「1999打2年全沒用」 過來人給建議 | 鄉民爆報看 | Oops | 聯合新聞網</a></p>
-<p><a href="https://udn.com/news/story/120911/6671353?utm_source=chatgpt.com">udn.com</a></p>
 <p>法律依據：第7條、第16條。</p>
 <p>建議：</p>
 <ul>
@@ -1422,8 +1419,6 @@
 <p>這幾種法律性質不同，不能一概而論。</p>
 <p>建議將停車位的權利性質、使用者、管理費及維護責任列入社區資料庫。</p>
 <h4><strong>5. 寵物吠叫、排泄及電梯使用問題</strong></h4>
-<p><a href="https://images.openai.com/static-rsc-4/anD3Z8hpCU2o292S47xBBGoCXe9KVau7KdAQDuEnPJQE_Df2FEkZiXB3fa1phbR4qXrI_Gz3WBsANGEJS_WMJKlotZ_H7HWmjlvZEvMtrLZBW6-2SfJIRk68UWDOmMdfp4zfvUUGgtyQYIrYictXdxVdTiyCH7XOTjTlfevbsF4?purpose=inline">一部大型犬飼育・多頭飼いも可能、トリミングスペースを備えたサービス付きペット共生型賃貸マンション 「コンフォリア・リヴ八坂富士見」竣工 | 東急不動産株式会社のプレスリリース</a></p>
-<p><a href="https://prtimes.jp/main/html/rd/p/000000539.000006953.html?utm_source=chatgpt.com">prtimes.jp</a></p>
 <p>法律依據：第16條及第23條。</p>
 <p>建議：</p>
 <ul>
@@ -1485,45 +1480,45 @@
 <p>法律依據：第10條、第11條、第36條、第57條。</p>
 <p>建議建立設備生命週期管理制度。</p>
 <p>例如：</p>
-<table>
+<table border="1">
 <thead>
-<tr>
-<th>設備</th>
-<th>管理重點</th>
+<tr style="height: 14.5008px;">
+<th style="height: 14.5008px;">設備</th>
+<th style="height: 14.5008px;">管理重點</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>電梯</td>
-<td>定期檢查及保養</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">電梯</td>
+<td style="height: 14px;">定期檢查及保養</td>
 </tr>
-<tr>
-<td>消防設備</td>
-<td>定期檢修申報</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">消防設備</td>
+<td style="height: 14px;">定期檢修申報</td>
 </tr>
-<tr>
-<td>發電機</td>
-<td>定期試運轉</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">發電機</td>
+<td style="height: 14px;">定期試運轉</td>
 </tr>
-<tr>
-<td>抽水設備</td>
-<td>檢查水位及運轉狀況</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">抽水設備</td>
+<td style="height: 14px;">檢查水位及運轉狀況</td>
 </tr>
-<tr>
-<td>地下室排水</td>
-<td>定期清理</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">地下室排水</td>
+<td style="height: 14px;">定期清理</td>
 </tr>
-<tr>
-<td>屋頂防水</td>
-<td>定期巡檢</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">屋頂防水</td>
+<td style="height: 14px;">定期巡檢</td>
 </tr>
-<tr>
-<td>外牆</td>
-<td>定期檢查裂縫及剝落</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">外牆</td>
+<td style="height: 14px;">定期檢查裂縫及剝落</td>
 </tr>
-<tr>
-<td>門禁監控</td>
-<td>檢查設備及個資管理</td>
+<tr style="height: 14px;">
+<td style="height: 14px;">門禁監控</td>
+<td style="height: 14px;">檢查設備及個資管理</td>
 </tr>
 </tbody>
 </table>
@@ -1617,7 +1612,7 @@
 <p>這種分級方式可以避免每件小事都變成法律訴訟。</p>
 <h4><strong>十三、住戶遇到糾紛時，應該向哪個機關求助？</strong></h4>
 <p>以下整理成實際使用的參考表。</p>
-<table>
+<table border="1">
 <thead>
 <tr>
 <th>問題</th>
@@ -1697,10 +1692,8 @@
 <p><strong>公寓大廈真正的價值，不是建築物有多高、設備有多豪華，而是數十戶、數百戶不同家庭，能否在共同空間中長期維持安全、清潔、安寧、公平及互相尊重的生活。</strong></p>
 <h4><strong>十五、重要法規及司法資料索引</strong></h4>
 <p>以下是本文使用及建議繼續研究的官方資料。</p>
-<p><a href="https://www.google.com/s2/favicons?domain=https://law.moj.gov.tw&amp;sz=32">image</a></p>
 <p><strong>法務部全國法規資料庫</strong></p>
 <p><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118&amp;utm_source=chatgpt.com">公寓大廈管理條例完整法條</a><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070119&amp;utm_source=chatgpt.com">公寓大廈管理條例施行細則（法規查詢）</a></p>
-<p><a href="https://www.google.com/s2/favicons?domain=https://judgment.judicial.gov.tw&amp;sz=32">image</a></p>
 <p><strong>司法院裁判書查詢系統</strong></p>
 <p><a href="https://judgment.judicial.gov.tw/FJUD/default.aspx?utm_source=chatgpt.com">司法院裁判書查詢</a></p>
 <p>可以使用案號、法條或關鍵字查詢判決原文。</p>
@@ -1717,5 +1710,5 @@
 <li>新北地院113年度訴字第238號</li>
 <li>臺南地院113年度簡上字第29號</li>
 </ul>
-<p>**最後的研究範圍說明：**本文逐條涵蓋第1條至第63條，並挑選代表性裁判說明司法見解，但並非1995年以來全部公寓大廈相關判決的完整判例彙編。法律適用還須核對最新修法、施行細則、地方自治規定及個案事實。</p>
-<p>如果要將這份研究進一步轉化為實際可以在社區使用的資料，我建議下一步製作一份**「台灣公寓大廈住戶權益與管委會管理實務手冊」**，將每條法律轉換成住戶可以直接使用的申訴書、管委會通知書、會議議案、財務公開表、二手菸污染紀錄表及漏水修繕責任確認書。</p>
+<p>最後的研究範圍說明：本文逐條涵蓋第1條至第63條，並挑選代表性裁判說明司法見解，但並非1995年以來全部公寓大廈相關判決的完整判例彙編。法律適用還須核對最新修法、施行細則、地方自治規定及個案事實。</p>
+<h2>英文版</h2>

@@ -1,0 +1,2051 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>英文版</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>公寓管理</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="About.html">About</a><ul class="dropdown">
+<li><a href="Features.html">Features</a></li>
+</ul>
+</li>
+<li><a href="法條.html">法條</a></li>
+<li class="has-children"><a href="釋法與管理.html">釋法與管理</a><ul class="dropdown">
+<li><a href="英文版.html">英文版</a></li>
+</ul>
+</li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<h1>英文版</h1>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="釋法與管理.html">Previous: 釋法與管理</a></div>
+<div class="next"></div>
+</nav>
+
+<p>以下採容易理解的法律英文（Plain Legal English），讓一般住戶、外籍屋主、外籍租客、物業管理人員及研究台灣公寓大廈制度的人都能閱讀。</p>
+<p>法規名稱統一翻譯為 <strong>Condominium Administration Act</strong>。這是本文採用的英文名稱；涉及台灣法律時，仍以中文正式法規名稱及原文為準。</p>
+<h4>Taiwan's Condominium Administration Act</h4>
+<h4>A Comprehensive Plain-English Guide to All 63 Articles, Common Residential Disputes, Practical Solutions, and Taiwanese Court Decisions</h4>
+<hr>
+<h4>Part I. Introduction: Why Taiwan Needs the Condominium Administration Act</h4>
+<p>In Taiwan's densely populated urban areas, condominiums and apartment buildings have become one of the most common forms of housing.</p>
+<p>Although individual apartments may belong to different owners, residents share the same building infrastructure, including:</p>
+<ul>
+<li>Stairways and elevators.</li>
+<li>Corridors and entrances.</li>
+<li>Rooftops and exterior walls.</li>
+<li>Underground parking facilities.</li>
+<li>Water supply and drainage systems.</li>
+<li>Fire protection equipment.</li>
+<li>Common land and public facilities.</li>
+</ul>
+<p>This creates a fundamental contradiction:</p>
+<p><strong>Every resident may own an individual apartment, but no resident can completely manage or use that apartment independently of the rest of the building.</strong></p>
+<p>For example:</p>
+<ul>
+<li>If an upstairs apartment leaks and damages the ceiling and furniture downstairs, who is responsible?</li>
+<li>Can a ground-floor resident enclose a shared corridor or public area for private use?</li>
+<li>Can a top-floor resident exclusively occupy the rooftop?</li>
+<li>Can a management committee independently increase monthly management fees?</li>
+<li>Can a committee prevent residents who have unpaid fees from using elevators?</li>
+<li>What can residents do about cigarette smoke, pets, noise, and unpleasant odors?</li>
+<li>Can residents demand access to the management committee's financial records?</li>
+<li>What happens when a condominium has never established a management committee?</li>
+<li>If common facilities are defective after a building is handed over, is the developer or the residents responsible?</li>
+</ul>
+<p>Without common legal rules, these issues can easily develop into serious disputes, distrust between neighbors, ineffective management, and costly litigation.</p>
+<p>Taiwan enacted the Condominium Administration Act in 1995 (Republic of China Year 84) to establish a legal framework for managing these shared residential environments.</p>
+<p>This guide explains the Act article by article, using plain English and practical examples. It also distinguishes three different levels of legal analysis:</p>
+<ol>
+<li><strong>Statutory requirements:</strong> What the legislation actually provides.</li>
+<li><strong>Judicial practice:</strong> How courts have interpreted legal provisions in specific disputes.</li>
+<li><strong>Practical recommendations:</strong> How condominium communities can resolve problems efficiently and fairly.</li>
+</ol>
+<p>An important principle should be emphasized:</p>
+<p>A condominium management committee is not a government authority. It cannot arbitrarily impose penalties that have no legal basis, nor can it infringe upon minority owners' lawful property rights simply because a majority of residents support a particular decision.</p>
+<p>The real purpose of the Act is to balance individual rights with the collective interests of the entire building.</p>
+<p><strong>Legal reference:</strong> The original legislation is available from Taiwan's Ministry of Justice, Laws and Regulations Database:</p>
+<p><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118</a></p>
+<p>This guide follows the statutory text referenced in the preceding discussion. Before using it in an actual legal dispute, readers should verify the latest legislation, enforcement rules, and applicable local regulations.</p>
+<hr>
+<h4>Part II. Chapter 1 — General Provisions (Articles 1–3)</h4>
+<p>These three articles establish the foundation of the entire Act.</p>
+<p>They explain:</p>
+<ul>
+<li>Why the legislation exists.</li>
+<li>Which government authorities are responsible.</li>
+<li>What legally constitutes an individually owned unit, common area, resident, and management committee.</li>
+</ul>
+<h4>Article 1 — Legislative Purpose</h4>
+<p><strong>Legal meaning</strong></p>
+<p>The purpose of the Act is to strengthen the management and maintenance of condominiums and improve residential living conditions.</p>
+<p>Matters not specifically regulated by this Act are governed by other applicable laws.</p>
+<p><strong>Plain-English explanation</strong></p>
+<p>The Act is not merely about collecting management fees or giving management committees authority over residents.</p>
+<p>Its purpose is to establish an orderly residential environment in which people living in the same building can coexist safely and reasonably.</p>
+<p>Other legislation may apply when the Act does not provide a complete answer.</p>
+<table border="1">
+<thead>
+<tr>
+<th>Type of dispute</th>
+<th>Potentially applicable legislation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Water leakage and compensation</td>
+<td>Civil Code</td>
+</tr>
+<tr>
+<td>Noise and interference with neighbors</td>
+<td>Civil Code and Noise Control Act</td>
+</tr>
+<tr>
+<td>Fire safety and escape routes</td>
+<td>Fire Services Act and Building Act</td>
+</tr>
+<tr>
+<td>Illegal construction</td>
+<td>Building Act</td>
+</tr>
+<tr>
+<td>Surveillance cameras and personal information</td>
+<td>Personal Data Protection Act</td>
+</tr>
+<tr>
+<td>Employment of building staff</td>
+<td>Labor Standards Act</td>
+</tr>
+<tr>
+<td>Condominium ownership disputes</td>
+<td>Condominium Administration Act and Civil Code</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Example</strong></p>
+<p>Resident A installs a drainage system on a balcony. Wastewater continuously drips onto Resident B's balcony below.</p>
+<p>This is not merely an internal management issue. It may also involve civil liability, neighboring-property relationships, and compensation for damages.</p>
+<p><strong>Practical solution</strong></p>
+<p>Document the problem with photographs and written records, notify the management committee, and request coordination.</p>
+<p>If the problem continues, contact the relevant local government authority or pursue civil remedies where appropriate.</p>
+<h4>Article 2 — Competent Authorities</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>The competent authorities are:</p>
+<ul>
+<li>Central authority: Ministry of the Interior.</li>
+<li>Special municipalities: Their respective municipal governments.</li>
+<li>Other counties and cities: Their respective county or city governments.</li>
+</ul>
+<p>Residents should generally contact the relevant local government department when dealing with condominium administration matters.</p>
+<p>For example, residents of a condominium in Changhua County should generally approach the relevant department of the Changhua County Government rather than asking the Ministry of the Interior to resolve an individual building dispute.</p>
+<p>Three functions should be distinguished:</p>
+<ul>
+<li>The management committee handles internal community administration.</li>
+<li>Local government authorities handle matters within their statutory jurisdiction.</li>
+<li>Courts resolve disputes requiring judicial determination.</li>
+</ul>
+<h4>Article 3 — Important Legal Definitions</h4>
+<p>This article is particularly important because many condominium disputes arise from misunderstandings about which areas belong to individual owners and which areas are shared.</p>
+<table border="1">
+<thead>
+<tr>
+<th>Legal term</th>
+<th>Plain-English meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Condominium</td>
+<td>A building containing separately owned and used units</td>
+<td>Apartment building</td>
+</tr>
+<tr>
+<td>Unit ownership</td>
+<td>Separate ownership of an individual unit together with shared ownership interests</td>
+<td>Private apartment plus common-area ownership</td>
+</tr>
+<tr>
+<td>Exclusive-use portion</td>
+<td>A separately identifiable part that can be independently owned and used</td>
+<td>Individual residential apartment</td>
+</tr>
+<tr>
+<td>Common area</td>
+<td>A part of the building shared by multiple owners</td>
+<td>Elevator, staircase, corridor</td>
+</tr>
+<tr>
+<td>Designated exclusive-use common area</td>
+<td>A common area legally designated for the use of a particular resident</td>
+<td>A designated shared garden</td>
+</tr>
+<tr>
+<td>Designated common-use private area</td>
+<td>A privately owned area legally designated for shared use</td>
+<td>A privately owned space made available as a common facility</td>
+</tr>
+<tr>
+<td>Unit Owners' Meeting</td>
+<td>A statutory meeting of condominium unit owners</td>
+<td>Annual condominium meeting</td>
+</tr>
+<tr>
+<td>Resident</td>
+<td>A unit owner, tenant, or other legally authorized occupant</td>
+<td>Owner or tenant</td>
+</tr>
+<tr>
+<td>Management Committee</td>
+<td>The legally established body responsible for condominium administration</td>
+<td>Chairperson, treasurer, supervisors</td>
+</tr>
+<tr>
+<td>Management Representative</td>
+<td>A person responsible for management when no committee has been established</td>
+<td>Appointed community representative</td>
+</tr>
+<tr>
+<td>Management Service Provider</td>
+<td>A company or individual engaged to provide management services</td>
+<td>Property management company</td>
+</tr>
+<tr>
+<td>Condominium Bylaws</td>
+<td>The community's governing rules</td>
+<td>Management fees, parking, pet regulations</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The most important principle:</strong></p>
+<p>Private ownership does not mean unrestricted use, and common ownership does not mean that everyone may use shared areas without restrictions.</p>
+<p>For example, living on the top floor does not automatically make the rooftop privately owned by that resident.</p>
+<p>This principle becomes particularly important under Articles 7, 9, and 23.</p>
+<hr>
+<h4>Part III. Chapter 2 — Rights and Obligations of Residents (Articles 4–24)</h4>
+<p>This chapter is among the most important parts of the Act for ordinary residents.</p>
+<p>Many common residential disputes involving water leakage, noise, secondhand smoke, pets, rooftops, corridors, parking spaces, management fees, and common funds can be analyzed under these provisions.</p>
+<h4>Article 4 — Ownership of Exclusive-Use Portions</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Each condominium owner generally has the right to use, lease, sell, or otherwise dispose of their individually owned unit.</p>
+<p>However, the ownership interest in common areas and the associated land rights generally cannot be separated from the ownership of the individual unit when transferred.</p>
+<p><strong>Example</strong></p>
+<p>When selling an apartment, an owner cannot ordinarily sell only the apartment while retaining the corresponding ownership interest in the shared elevator and stairways.</p>
+<p><strong>Practical recommendation</strong></p>
+<p>Before purchasing a condominium, verify:</p>
+<ul>
+<li>The registered boundaries of the exclusive-use portion.</li>
+<li>Ownership interests in common areas.</li>
+<li>Land ownership interests.</li>
+<li>Whether a parking space has independent ownership or merely a right of use.</li>
+<li>Whether any common areas have designated exclusive-use arrangements.</li>
+</ul>
+<h4>Article 5 — Use of Private Property Must Not Interfere with Others</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Owning an apartment does not mean that its owner may use it in any manner whatsoever.</p>
+<p>A resident must not use their property in a way that interferes with the normal use of the building or damages the legitimate interests of other owners.</p>
+<p><strong>Common examples</strong></p>
+<ol>
+<li>Converting a residential apartment into a business receiving excessive numbers of visitors.</li>
+<li>Creating persistent and serious noise.</li>
+<li>Conducting construction that compromises structural safety.</li>
+<li>Producing excessive cooking fumes or pollution.</li>
+<li>Storing dangerous materials.</li>
+</ol>
+<p><strong>Practical solution</strong></p>
+<p>The management committee should first determine whether the activity violates the building's approved use, applicable building regulations, or the condominium bylaws.</p>
+<p>It should not demand that residents stop lawful activities merely because other residents dislike them.</p>
+<h4>Article 6 — Cooperation with Repairs and Necessary Access</h4>
+<p>This article is especially important in disputes involving water leakage and building maintenance.</p>
+<p><strong>Plain-English explanation</strong></p>
+<p>A resident cannot automatically refuse access to their apartment simply because they own it.</p>
+<p>If access is necessary to repair pipes, walls, or equipment serving other apartments or the building, the resident may have a legal obligation to cooperate.</p>
+<p>Similarly, the management committee may need access to a particular apartment to repair common facilities.</p>
+<p>Three principles should be followed:</p>
+<ol>
+<li>Choose the method that causes the least damage.</li>
+<li>Provide reasonable advance notice and coordinate the work.</li>
+<li>Repair or compensate for damage caused during construction or maintenance.</li>
+</ol>
+<p><strong>Example</strong></p>
+<p>A drainage pipe in the fifth-floor bathroom leaks. The pipe passes through the ceiling structure of the fourth-floor apartment.</p>
+<p>The fourth-floor resident should not unreasonably refuse necessary inspection and repair.</p>
+<p>However, the fifth-floor owner and contractors must not arbitrarily destroy the fourth-floor apartment's interior decoration. Any damage caused must be repaired or compensated.</p>
+<p><strong>Recommended repair procedure</strong></p>
+<ul>
+<li>Identify the source of the leakage.</li>
+<li>Have qualified personnel determine whether the pipe is private or common property.</li>
+<li>Photograph the area before work begins.</li>
+<li>Notify affected residents in writing.</li>
+<li>Establish responsibility for construction and restoration.</li>
+<li>Conduct a joint inspection after completion.</li>
+</ul>
+<h4>Article 7 — Certain Common Areas Cannot Become Private Exclusive-Use Areas</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Some areas cannot legally be converted into private spaces, even if residents agree.</p>
+<p>The Act specifically restricts designated exclusive use of areas such as:</p>
+<ul>
+<li>Land occupied by the building itself.</li>
+<li>Corridors and stairways connecting multiple apartments.</li>
+<li>Passages and entrance halls leading outside.</li>
+<li>Community access roads and fire lanes.</li>
+<li>Building foundations, major beams, load-bearing walls, floors, and roof structures.</li>
+<li>Other common areas indispensable to ordinary residential use.</li>
+</ul>
+<p><strong>Common disputes</strong></p>
+<p>Examples include:</p>
+<ul>
+<li>A top-floor resident occupying the rooftop.</li>
+<li>A ground-floor resident enclosing a shared corridor.</li>
+<li>A resident using an emergency staircase as a storage room.</li>
+<li>A resident blocking a shared entrance.</li>
+<li>A resident removing a load-bearing wall.</li>
+</ul>
+<p><strong>Practical solution</strong></p>
+<p>The management committee should review the building's completion drawings, occupancy permit, and condominium bylaws before deciding whether a disputed area can legally be designated for exclusive use.</p>
+<p>Longstanding informal use does not automatically establish legal ownership or exclusive-use rights.</p>
+<h4>Article 8 — Restrictions on Alterations to Exterior Walls, Balconies, and Rooftops</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Residents cannot independently alter the building's exterior walls, rooftop structures, or designated disaster-prevention facilities.</p>
+<p>Examples include:</p>
+<ul>
+<li>Changing the exterior color.</li>
+<li>Installing protruding metal window grilles.</li>
+<li>Installing rooftop advertisements.</li>
+<li>Altering exterior structures.</li>
+<li>Installing other facilities that affect the building's overall appearance or safety.</li>
+</ul>
+<p>Where restrictions are properly established through the bylaws or a resolution of the Unit Owners' Meeting, and the relevant statutory requirements are satisfied, residents must comply.</p>
+<p>The law also provides for certain anti-fall protection installations for households with qualifying family circumstances, provided they do not interfere with escape routes or protrude beyond the exterior wall.</p>
+<p><strong>Example</strong></p>
+<p>A resident installs metal window grilles for security.</p>
+<p>However, the grilles protrude beyond the building exterior or violate applicable construction regulations.</p>
+<p>The fact that other apartments have similar installations does not automatically make the installation lawful.</p>
+<p><strong>Practical solution</strong></p>
+<p>The community should establish consistent exterior-design and safety standards, including approved installation methods that satisfy fire escape and building requirements.</p>
+<h4>Article 9 — Rights to Use Common Areas</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Condominium owners generally have rights to use and benefit from common areas and the underlying land according to their ownership interests.</p>
+<p>However, common areas must be used according to their intended purpose and customary function.</p>
+<p>Examples:</p>
+<ul>
+<li>Elevators are intended for normal transportation.</li>
+<li>Stairways are intended for circulation and emergency evacuation.</li>
+<li>Courtyards are intended for shared activities or their approved purposes.</li>
+<li>Underground parking facilities are intended for lawful parking.</li>
+<li>Rooftops must be used according to their legally approved functions.</li>
+</ul>
+<p>A resident does not acquire permanent ownership merely because they frequently use a particular common area.</p>
+<p>The law permits certain alternative arrangements through lawful agreements, provided they do not violate building, planning, or other applicable regulations.</p>
+<h4>Article 10 — Who Pays for Repairs to Private and Common Areas?</h4>
+<p>This is one of the most important and frequently applied provisions of the Act.</p>
+<p>The law distinguishes between different types of property.</p>
+<table border="1">
+<thead>
+<tr>
+<th>Property type</th>
+<th>Responsible party</th>
+<th>Expense</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exclusive-use portion</td>
+<td>Individual owner</td>
+<td>Individual owner</td>
+</tr>
+<tr>
+<td>Designated exclusive-use common area</td>
+<td>Determined by law and the applicable agreement</td>
+<td>Generally the designated user, subject to the actual legal arrangement</td>
+</tr>
+<tr>
+<td>Common area</td>
+<td>Management Committee or Management Representative coordinates maintenance</td>
+<td>Common fund or shared contributions</td>
+</tr>
+<tr>
+<td>Common-area damage caused by a particular resident's negligence</td>
+<td>Responsible resident</td>
+<td>Responsible resident</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Example 1: Leakage from rooftop waterproofing</strong></p>
+<p>If the rooftop is common property, maintenance is generally handled by the management committee, with expenses paid from the common fund or shared by owners according to their ownership interests.</p>
+<p>However, if the rooftop has been legally designated for exclusive use, the bylaws and specific agreement must be examined before determining who pays.</p>
+<p><strong>Example 2: Damage to common pipes caused by renovation</strong></p>
+<p>If a resident's renovation work damages a common water pipe, the responsible resident may be required to pay for the repair.</p>
+<p><strong>Practical recommendation</strong></p>
+<p>The community should maintain a common-facility register identifying:</p>
+<ul>
+<li>Pipe locations.</li>
+<li>Whether pipes are private or common.</li>
+<li>Responsibilities for waterproofing and exterior walls.</li>
+<li>Maintenance responsibilities for elevators, fire equipment, and pumps.</li>
+<li>Rules for allocating repair expenses.</li>
+</ul>
+<p>This prevents residents from repeatedly arguing about responsibility whenever a leak occurs.</p>
+<h4>Article 11 — Major Repairs Cannot Be Decided Solely by the Management Committee</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Major repairs, improvements, or demolition involving common areas generally require a resolution of the Unit Owners' Meeting.</p>
+<p>Examples include:</p>
+<ul>
+<li>Replacing the entire building's elevators.</li>
+<li>Replacing rooftop waterproofing systems.</li>
+<li>Major exterior-wall repairs.</li>
+<li>Replacing the common fire protection system.</li>
+<li>Reconstructing major community facilities.</li>
+</ul>
+<p>Expenses are generally paid from the common fund or allocated among owners according to their ownership interests, unless a lawful alternative arrangement applies.</p>
+<p><strong>Practical recommendation</strong></p>
+<p>Divide repair work into three categories:</p>
+<ol>
+<li>Emergency repairs to prevent immediate danger or further serious damage.</li>
+<li>Ordinary maintenance covered by existing budgets and authorized procedures.</li>
+<li>Major construction requiring a Unit Owners' Meeting resolution.</li>
+</ol>
+<p>For significant projects, obtain at least two or three quotations and preserve contracts, estimates, and acceptance records.</p>
+<h4>Article 12 — Repairs to Shared Walls, Floors, and Internal Pipes</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>If a shared wall, floor structure, or internal pipe serving two apartments is damaged, the relevant owners generally share the repair expenses.</p>
+<p>However, if one party caused the damage, that party may be responsible for the full cost.</p>
+<p><strong>Example</strong></p>
+<p>A pipe inside the floor structure between the third and fourth floors leaks.</p>
+<p>The fact that water appears on the third floor does not automatically make the fourth-floor resident responsible.</p>
+<p>The ownership of the pipe, the cause of the damage, and the evidence must first be established.</p>
+<h4>Article 13 — Reconstruction of Condominiums</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>As a general rule, reconstruction of an entire condominium requires the consent of all unit owners and relevant land-right holders.</p>
+<p>However, statutory exceptions exist, including:</p>
+<ol>
+<li>Reconstruction carried out under an urban renewal plan.</li>
+<li>Buildings that are seriously damaged, collapsing, deteriorated, or dangerous to public safety.</li>
+<li>Serious damage caused by earthquakes, floods, typhoons, fires, or other major disasters.</li>
+</ol>
+<p><strong>Practical issue</strong></p>
+<p>In older condominiums, some residents want reconstruction while others oppose it.</p>
+<p>Ordinary voluntary reconstruction, urban renewal, and reconstruction of dangerous buildings must be distinguished because they involve different legal procedures.</p>
+<p>A simple majority vote does not automatically authorize every type of reconstruction.</p>
+<h4>Article 14 — Handling Owners Who Oppose Reconstruction of Dangerous Buildings</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Where the dangerous-building conditions under Article 13 are satisfied and a lawful reconstruction resolution is adopted, the management committee or management representative may seek a court order requiring an opposing owner to transfer their ownership and associated land rights if that owner refuses to comply with the applicable legal procedure.</p>
+<p>The management committee cannot simply force residents to move out.</p>
+<p>A lawful judicial process is required.</p>
+<h4>Article 15 — Buildings Must Be Used for Their Approved Purposes</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Residents must use their apartments according to the occupancy permit and applicable condominium bylaws.</p>
+<p>Examples:</p>
+<ul>
+<li>A residential apartment cannot automatically be converted into an unlawful commercial establishment.</li>
+<li>A parking area cannot arbitrarily become a residential room.</li>
+<li>An approved common facility cannot be converted into another use without proper authorization.</li>
+</ul>
+<p>The management committee should first request compliance and, if necessary, report violations to the competent authority.</p>
+<h4>Article 16 — Noise, Pollution, Garbage, Common Corridors, and Pets</h4>
+<p>This is one of the most frequently relevant provisions in everyday condominium life.</p>
+<h4>1. Noise and pollution</h4>
+<p>Residents must not engage in activities that cause pollution, unpleasant odors, excessive noise, vibration, or comparable interference with residential life.</p>
+<p>Examples include:</p>
+<ul>
+<li>Improper garbage disposal.</li>
+<li>Releasing pollutants.</li>
+<li>Creating persistent unpleasant odors.</li>
+<li>Excessive noise.</li>
+<li>Excessive vibration.</li>
+<li>Other comparable disturbances.</li>
+</ul>
+<p>For example, cigarette smoke from a balcony may enter neighboring apartments and potentially involve this article and relevant Civil Code provisions.</p>
+<p>Whether the conduct is legally actionable depends on its severity, duration, frequency, and available evidence.</p>
+<h4>2. Common passages cannot become private storage areas</h4>
+<p>Common corridors, stairways, emergency exits, fire lanes, and designated disaster-prevention facilities cannot be obstructed by unauthorized objects, fences, or storage arrangements.</p>
+<p>Examples include:</p>
+<ul>
+<li>Shoe cabinets.</li>
+<li>Cardboard boxes.</li>
+<li>Furniture.</li>
+<li>Private barriers.</li>
+<li>Unauthorized parking.</li>
+</ul>
+<h4>3. Renovations must not damage structural components</h4>
+<p>Residents must not arbitrarily remove load-bearing walls or damage major beams and structural elements.</p>
+<h4>4. Keeping pets</h4>
+<p>Keeping animals must not interfere with public hygiene, peace, or safety.</p>
+<p>A condominium's bylaws may also contain lawful restrictions on pets, but their validity and scope must be evaluated in light of the relevant legislation.</p>
+<p><strong>Important principle</strong></p>
+<p>A single complaint about a barking dog does not automatically justify forcing a resident to move out.</p>
+<p>Likewise, a blanket pet prohibition in the bylaws should not be assumed lawful without examining how the rule was adopted and whether it is legally enforceable.</p>
+<p><strong>Practical solutions</strong></p>
+<table border="1">
+<thead>
+<tr>
+<th>Problem</th>
+<th>Recommended approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Barking dogs</td>
+<td>Record frequency and duration; request corrective measures</td>
+</tr>
+<tr>
+<td>Pet waste</td>
+<td>Establish common-area cleaning rules</td>
+</tr>
+<tr>
+<td>Smoking</td>
+<td>Establish smoke-free common areas and a reporting procedure</td>
+</tr>
+<tr>
+<td>Renovation noise</td>
+<td>Set construction hours and advance notification requirements</td>
+</tr>
+<tr>
+<td>Garbage odors</td>
+<td>Require sorting, sealed containers, and scheduled collection</td>
+</tr>
+<tr>
+<td>Objects in corridors</td>
+<td>Photograph, notify, and establish a removal deadline</td>
+</tr>
+<tr>
+<td>Obstructed fire exits</td>
+<td>Remove obstructions immediately and notify the appropriate authority</td>
+</tr>
+</tbody>
+</table>
+<p>Secondhand smoke deserves particular attention.</p>
+<p>Smoke may enter neighboring apartments through door gaps, windows, pipe shafts, and structural openings.</p>
+<p>A condominium can establish reporting procedures, prohibit smoking in legally restricted common areas, and improve building sealing and ventilation.</p>
+<p>However, internal bylaws cannot replace statutory environmental or fire-safety enforcement.</p>
+<h4>Article 17 — Public Liability Insurance for Hazardous Businesses</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Residents operating certain hazardous businesses, including restaurants, gas-related businesses, welding operations, or businesses storing flammable or explosive materials, may be legally required to obtain public liability insurance.</p>
+<p>If such activities increase the fire insurance premiums of other residents, the responsible operator may also be required to compensate for the additional costs.</p>
+<p>If the operator fails to obtain the required insurance after seven days' notice, the management committee may arrange insurance on their behalf and recover the expense.</p>
+<p><strong>Practical recommendation</strong></p>
+<p>For spaces used for restaurants, gas-related activities, or welding, the management committee should periodically verify insurance and fire-safety documentation.</p>
+<h4>Article 18 — Establishment and Management of the Common Fund</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>A condominium should establish a common fund.</p>
+<p>Its sources may include:</p>
+<ol>
+<li>Contributions required from the original developer.</li>
+<li>Contributions collected from owners under lawful resolutions.</li>
+<li>Interest and other investment income.</li>
+<li>Other lawful income.</li>
+</ol>
+<p>The common fund must be deposited into a dedicated account.</p>
+<p>It must not be treated as the personal money of the chairperson or treasurer.</p>
+<p>Its use should comply with applicable Unit Owners' Meeting resolutions.</p>
+<p><strong>Practical recommendation</strong></p>
+<p>Organize the common fund into categories:</p>
+<ul>
+<li>Routine maintenance reserve.</li>
+<li>Elevator replacement reserve.</li>
+<li>Exterior-wall and waterproofing reserve.</li>
+<li>Fire-safety equipment replacement reserve.</li>
+<li>Emergency reserve.</li>
+</ul>
+<p>The account balance should be disclosed periodically.</p>
+<h4>Article 19 — Common Funds Cannot Be Independently Withdrawn by Individual Owners</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Rights relating to the common fund are associated with condominium ownership and generally transfer with the apartment.</p>
+<p>They are not personal deposits that an owner can independently withdraw.</p>
+<p><strong>Example</strong></p>
+<p>When selling an apartment, the former owner cannot demand repayment of all previous contributions to the common fund.</p>
+<h4>Article 20 — Financial Disclosure and Handover of Management Records</h4>
+<p>This article is central to residents' rights to financial transparency.</p>
+<p><strong>Plain-English explanation</strong></p>
+<p>The management committee must periodically disclose:</p>
+<ul>
+<li>Common-fund income.</li>
+<li>Management-fee income.</li>
+<li>Common-fund expenses.</li>
+<li>The purposes of expenditures.</li>
+<li>The management and custody of funds.</li>
+</ul>
+<p>When the management committee changes, it must transfer relevant records, including:</p>
+<ul>
+<li>Financial books.</li>
+<li>Accounting vouchers.</li>
+<li>Financial statements.</li>
+<li>Bankbooks and account information.</li>
+<li>Official seals.</li>
+<li>Common-fund balances.</li>
+</ul>
+<p>If responsible persons refuse to disclose or transfer records, a written demand and the applicable statutory procedure may be used to seek administrative or judicial remedies.</p>
+<p><strong>Recommended minimum financial reporting system</strong></p>
+<table border="1">
+<thead>
+<tr>
+<th>Item</th>
+<th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Previous month's balance</td>
+<td>NT$500,000</td>
+</tr>
+<tr>
+<td>Monthly management-fee income</td>
+<td>NT$80,000</td>
+</tr>
+<tr>
+<td>Common-fund income</td>
+<td>NT$20,000</td>
+</tr>
+<tr>
+<td>Security services</td>
+<td>NT$35,000</td>
+</tr>
+<tr>
+<td>Cleaning services</td>
+<td>NT$15,000</td>
+</tr>
+<tr>
+<td>Elevator maintenance</td>
+<td>NT$10,000</td>
+</tr>
+<tr>
+<td>Current balance</td>
+<td>NT$540,000</td>
+</tr>
+</tbody>
+</table>
+<p>These are illustrative figures only. Actual figures must be reconciled against bank statements and supporting documents.</p>
+<h4>Article 21 — Recovery of Unpaid Management Fees</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>If a resident fails to pay legally required common-fund contributions, management fees, or other expenses, and the statutory conditions are satisfied, the management committee may pursue payment through the courts.</p>
+<p>The claim may include the principal amount and applicable late-payment interest.</p>
+<p><strong>Important principle</strong></p>
+<p>Failure to pay management fees does not authorize the management committee to arbitrarily:</p>
+<ul>
+<li>Disconnect water.</li>
+<li>Disconnect electricity.</li>
+<li>Disable elevators.</li>
+<li>Block access to the apartment.</li>
+<li>Prevent residents from entering or leaving the building.</li>
+</ul>
+<p>The proper procedure is:</p>
+<ol>
+<li>Verify the outstanding amount.</li>
+<li>Check the bylaws and applicable resolutions.</li>
+<li>Issue a written payment demand.</li>
+<li>File a legal claim if necessary.</li>
+<li>Enforce the judgment through lawful procedures.</li>
+</ol>
+<h4>Article 22 — Court-Ordered Removal of Seriously Noncompliant Residents</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>This provision creates a serious legal remedy.</p>
+<p>It does not authorize the management committee to independently evict a resident.</p>
+<p>The Act identifies circumstances such as:</p>
+<ol>
+<li>Repeated serious failure to pay legally required expenses after enforcement.</li>
+<li>Continued violations after administrative penalties have been imposed.</li>
+<li>Other serious violations of the law or condominium bylaws.</li>
+</ol>
+<p>The relevant procedures generally require the resident to be urged to correct the violation, followed by the necessary Unit Owners' Meeting resolution and court proceedings.</p>
+<p>Where the violator is the owner, the legal process may also involve an order requiring transfer of ownership and associated land rights.</p>
+<p><strong>Practical warning</strong></p>
+<p>An ordinary neighbor dispute, one noise incident, or a short period of unpaid fees does not automatically justify forced removal.</p>
+<h4>Article 23 — Condominium Bylaws as the Community's Governing Charter</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>A condominium community may establish bylaws to regulate shared living arrangements.</p>
+<p>The bylaws may address:</p>
+<ul>
+<li>Exclusive-use and common areas.</li>
+<li>Designated exclusive-use and common-use arrangements.</li>
+<li>Public-area usage.</li>
+<li>Pet regulations.</li>
+<li>Procedures for handling violations.</li>
+<li>Financial supervision.</li>
+<li>Special voting requirements.</li>
+<li>Dispute-resolution procedures.</li>
+</ul>
+<p>The Act identifies seven categories of matters that must be properly included in the bylaws to have the intended legal effect.</p>
+<p><strong>Practical recommendation</strong></p>
+<p>Do not rely exclusively on outdated bylaws supplied by the developer when the building was first completed.</p>
+<p>Update the bylaws to address modern residential issues, including:</p>
+<ol>
+<li>Secondhand smoke and unpleasant odors.</li>
+<li>Pet management.</li>
+<li>Renovation hours and construction procedures.</li>
+<li>Common-area use.</li>
+<li>Surveillance cameras and personal-data protection.</li>
+<li>Financial transparency.</li>
+<li>Emergency repair authorization.</li>
+<li>Management-fee collection.</li>
+<li>Dispute-resolution procedures.</li>
+</ol>
+<p>Bylaws must not violate legislation or arbitrarily infringe upon residents' legal rights.</p>
+<h4>Article 24 — Bylaws and Obligations Continue When Ownership Changes</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>A purchaser should obtain the condominium bylaws, meeting records, and financial information before completing a purchase.</p>
+<p>After ownership transfers, the new owner remains subject to applicable lawful bylaws and relevant obligations.</p>
+<p>Tenants and other lawful occupants must also comply with applicable residential obligations.</p>
+<p><strong>Before purchasing an apartment, check:</strong></p>
+<ul>
+<li>Whether management fees are outstanding.</li>
+<li>Whether common construction projects remain incomplete.</li>
+<li>Whether major repairs are planned.</li>
+<li>Whether parking spaces are subject to disputes.</li>
+<li>Whether rooftops, balconies, or gardens are designated exclusive-use areas.</li>
+<li>Whether the condominium is involved in litigation.</li>
+</ul>
+<p>These matters can directly affect residential quality and future financial obligations.</p>
+<hr>
+<h4>Part IV. Chapter 3 — Management Organizations (Articles 25–40)</h4>
+<p>This chapter determines who manages the condominium, who has decision-making authority, how meetings are conducted, how representatives are elected, and how the management committee is supervised.</p>
+<p><strong>The central principle is that the Unit Owners' Meeting is the condominium's principal decision-making body, while the Management Committee is responsible for implementing management decisions.</strong></p>
+<p>The two must not be confused.</p>
+<h4>Article 25 — Unit Owners' Meetings</h4>
+<p>At least one regular meeting should be held each year.</p>
+<p>An extraordinary meeting may be required when urgent circumstances arise or when the statutory proportion of owners submits a written request.</p>
+<p><strong>Example</strong></p>
+<p>The condominium needs to replace its elevators, or serious financial irregularities are discovered.</p>
+<p>An extraordinary meeting may be appropriate.</p>
+<p>The meeting must be convened by a person legally authorized to do so.</p>
+<p>A resident cannot simply post an announcement and assume that the resulting meeting is a valid Unit Owners' Meeting.</p>
+<h4>Article 26 — Separate Management of Mixed Residential and Commercial Buildings</h4>
+<p>Large condominiums may include residential apartments, offices, and shopping areas.</p>
+<p>Where the relevant portions have independent entrances and satisfy statutory requirements, the law permits separate management arrangements through the required consent and procedural mechanisms.</p>
+<p><strong>Example</strong></p>
+<p>A shopping center on the first floor has different operating hours, cleaning requirements, and management expenses from the residential apartments above.</p>
+<p>Separate management may be appropriate, provided that common facilities, funds, and shared expenses are properly addressed.</p>
+<h4>Article 27 — Voting Rights and Proxies</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>As a general rule, each exclusive-use unit has one voting right.</p>
+<p>Where several people jointly own one unit, they should appoint one person to exercise the voting right.</p>
+<p>The Act also limits excessive voting control by owners holding too many units or excessively large ownership interests.</p>
+<p>A resident who cannot attend may appoint an eligible representative through a written proxy, subject to statutory requirements.</p>
+<p><strong>Practical recommendation</strong></p>
+<p>Preserve:</p>
+<ul>
+<li>The unit-owner register.</li>
+<li>Attendance records.</li>
+<li>Proxy documents.</li>
+<li>Ballots.</li>
+<li>Voting calculations.</li>
+</ul>
+<p>These records may become important evidence if a meeting's legality is challenged.</p>
+<h4>Article 28 — Establishing a Management Committee in Newly Completed Buildings</h4>
+<p>When the ownership registration reaches the statutory number of owners and ownership-interest thresholds, the developer must convene the first Unit Owners' Meeting within the legally specified period.</p>
+<p>The meeting establishes a Management Committee or appoints a Management Representative.</p>
+<p>Before the management organization is established, the developer has statutory management responsibilities.</p>
+<p><strong>Practical issue</strong></p>
+<p>If the developer hands over apartments but no management organization is established, common facilities may not be maintained properly, and disputes may arise concerning common funds, equipment, and responsibility.</p>
+<h4>Article 29 — Establishment and Terms of the Management Committee</h4>
+<p>Every condominium should establish a Management Committee or appoint a Management Representative.</p>
+<p>The committee members elect a chairperson to represent the committee in external matters.</p>
+<p>The Act regulates the terms of office and relevant restrictions on committee membership and reappointment.</p>
+<p>A committee member does not necessarily have to be an owner, unless the bylaws or lawful Unit Owners' Meeting resolutions provide otherwise.</p>
+<p><strong>Important principle</strong></p>
+<p>The chairperson is not the owner or ruler of the building.</p>
+<p>The chairperson is a representative responsible for carrying out authorized management duties.</p>
+<h4>Article 29-1 — Management Organizations for Older Buildings with Safety Risks</h4>
+<p>For certain older condominiums identified by the competent authority as potentially dangerous, the government may require the establishment and registration of a Management Committee or Management Representative within a specified period.</p>
+<p>Failure to comply may result in penalties under Article 49-1.</p>
+<p>The purpose is to prevent older buildings from remaining without responsible management.</p>
+<h4>Article 30 — Proper Notice of Meetings</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Ordinary Unit Owners' Meetings generally require written notice at least ten days before the meeting.</p>
+<p>In urgent circumstances, an extraordinary meeting may be announced with a shorter notice period, but the announcement period must not be less than two days.</p>
+<p>Management Committee elections must be included in the meeting notice.</p>
+<p>They should not be unexpectedly introduced as an unannounced motion.</p>
+<p><strong>Practical recommendation</strong></p>
+<p>Meeting notices should clearly state:</p>
+<ul>
+<li>Date and time.</li>
+<li>Location.</li>
+<li>Convening authority.</li>
+<li>Agenda items.</li>
+<li>Election matters.</li>
+<li>Voting procedures.</li>
+<li>Proxy requirements.</li>
+</ul>
+<h4>Article 31 — Voting Thresholds for the First Meeting</h4>
+<p>Unless the bylaws provide otherwise, the first meeting must generally satisfy both attendance and approval thresholds:</p>
+<ul>
+<li>At least two-thirds of unit owners attend.</li>
+<li>Attending owners represent at least two-thirds of ownership interests.</li>
+<li>At least three-quarters of attending owners approve.</li>
+<li>Approving owners represent at least three-quarters of the ownership interests represented at the meeting.</li>
+</ul>
+<p><strong>Example</strong></p>
+<p>A condominium has 30 units.</p>
+<p>If no special bylaws apply, at least 20 owners must attend the first meeting, and the ownership-interest threshold must also be met.</p>
+<p>The resolution then requires the relevant three-quarter approval thresholds.</p>
+<p>Both the number of owners and ownership interests must be considered.</p>
+<h4>Article 32 — Second Meetings When the First Meeting Fails to Meet the Required Threshold</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>If the first meeting fails to meet the required thresholds, a second meeting may be convened to consider the same matter.</p>
+<p>The statutory attendance requirements are reduced, but the second meeting must still satisfy requirements such as:</p>
+<ul>
+<li>Attendance by at least three unit owners.</li>
+<li>Attendance representing at least one-fifth of all owners.</li>
+<li>Attendance representing at least one-fifth of total ownership interests.</li>
+<li>Approval by more than half of attending owners.</li>
+<li>Approval representing more than half of the ownership interests represented.</li>
+</ul>
+<p>The minutes must be delivered to all owners.</p>
+<p>Owners may submit written objections within seven days.</p>
+<p>The resolution is treated as established only if the statutory objection thresholds are not exceeded.</p>
+<p><strong>Important warning</strong></p>
+<p>A second meeting does not mean that three people can attend and decide anything they want for the entire building.</p>
+<p>The statutory conditions must all be satisfied.</p>
+<h4>Article 33 — Special Consent Requirements for Certain Decisions</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Certain decisions directly affect the exclusive property rights of particular owners.</p>
+<p>A majority vote cannot automatically eliminate those rights.</p>
+<p>Examples include:</p>
+<ul>
+<li>Converting an owner's exclusive-use portion into a designated common-use area, which requires the relevant owner's consent.</li>
+<li>Installing rooftop advertising or telecommunications equipment, which may require the consent of top-floor residents.</li>
+<li>Installing similar facilities on particular floors, which may require consent from affected owners.</li>
+<li>Changing existing designated exclusive-use arrangements, which generally requires the consent of the affected owner or user under the applicable legal conditions.</li>
+</ul>
+<p><strong>Example</strong></p>
+<p>The condominium wants to install a large telecommunications base station on the rooftop.</p>
+<p>Even if most residents support the project, the special statutory protection of the top-floor residents cannot be ignored.</p>
+<h4>Article 34 — Meeting Minutes Must Be Preserved and Delivered</h4>
+<p>Meeting minutes must record:</p>
+<ul>
+<li>The proceedings.</li>
+<li>Matters discussed.</li>
+<li>Resolutions adopted.</li>
+<li>The chairperson's signature.</li>
+</ul>
+<p>The minutes should be delivered to owners and announced within fifteen days after the meeting.</p>
+<p>Attendance sheets and proxy documents must also be preserved.</p>
+<h4>Article 35 — Residents' Right to Inspect Important Documents</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Interested parties may request access to or copies of important condominium records when necessary.</p>
+<p>These may include:</p>
+<ul>
+<li>Condominium bylaws.</li>
+<li>Common-fund balances.</li>
+<li>Accounting vouchers.</li>
+<li>Accounting books.</li>
+<li>Financial statements.</li>
+<li>Outstanding management-fee records.</li>
+<li>Management Committee meeting minutes.</li>
+<li>Unit Owners' Meeting minutes.</li>
+</ul>
+<p>The committee cannot refuse without legitimate grounds.</p>
+<p>However, access to records must respect other residents' privacy and personal information.</p>
+<p>The right to inspect records does not authorize unrestricted disclosure of identity numbers, telephone numbers, bank account details, or other sensitive information.</p>
+<h4>Article 36 — Statutory Responsibilities of the Management Committee</h4>
+<p>This article identifies the committee's responsibilities.</p>
+<p>They can be divided into six categories:</p>
+<table border="1">
+<thead>
+<tr>
+<th>Category</th>
+<th>Responsibilities</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Implementing resolutions</td>
+<td>Carrying out Unit Owners' Meeting decisions</td>
+</tr>
+<tr>
+<td>Common-area maintenance</td>
+<td>Cleaning, repairs, and facility management</td>
+</tr>
+<tr>
+<td>Safety management</td>
+<td>Maintaining public safety and residential conditions</td>
+</tr>
+<tr>
+<td>Financial management</td>
+<td>Collecting fees and managing common funds</td>
+</tr>
+<tr>
+<td>Records management</td>
+<td>Preserving bylaws, drawings, meeting records, and financial documents</td>
+</tr>
+<tr>
+<td>Personnel management</td>
+<td>Hiring, appointing, and supervising property management personnel</td>
+</tr>
+</tbody>
+</table>
+<p>The committee must also fulfill applicable building safety inspection, fire equipment inspection, and reporting obligations.</p>
+<p><strong>Practical recommendation</strong></p>
+<p>Every management committee should prepare an annual work plan.</p>
+<p>It should not focus exclusively on collecting management fees while neglecting fire safety, elevators, exterior walls, waterproofing, and common facilities.</p>
+<h4>Article 37 — Management Committee Resolutions Must Comply with the Law</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>The committee cannot make decisions that violate legislation, condominium bylaws, or Unit Owners' Meeting resolutions.</p>
+<p>For example, if the Unit Owners' Meeting has restricted the use of the common fund to a particular project, the committee cannot independently divert the money to unrelated purposes.</p>
+<h4>Article 38 — The Management Committee Can Participate in Legal Proceedings</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>The Management Committee has legal standing to act as a plaintiff or defendant in court proceedings.</p>
+<p>Examples include:</p>
+<ul>
+<li>Suing residents for unpaid management fees.</li>
+<li>Being sued over common-facility management.</li>
+<li>Pursuing claims against a developer for failure to hand over common facilities.</li>
+</ul>
+<p>Where the committee becomes involved in litigation, important developments should be reported to the Unit Owners' Meeting.</p>
+<h4>Article 39 — The Management Committee Is Accountable to the Unit Owners' Meeting</h4>
+<p>The chairperson and committee members are not independent rulers of the condominium.</p>
+<p>They must report management activities and financial conditions to the Unit Owners' Meeting.</p>
+<h4>Article 40 — Application of Relevant Rules to a Management Representative</h4>
+<p>Where no Management Committee has been established, a Management Representative may perform the management functions.</p>
+<p>The relevant provisions concerning management responsibilities, legal proceedings, and accountability also apply.</p>
+<p>Having only one person responsible for management does not eliminate obligations to maintain records, disclose financial information, and report to residents.</p>
+<hr>
+<h4>Part V. Chapter 4 — Management Service Providers (Articles 41–46)</h4>
+<p>This chapter regulates property management companies, building personnel, and professional management services.</p>
+<h4>Article 41 — Property Management Companies Must Obtain Legal Authorization</h4>
+<p>Companies providing regulated condominium management services must obtain the required approval, complete company registration, and obtain the necessary registration certificates.</p>
+<p><strong>Example</strong></p>
+<p>When hiring a property management company, a condominium should verify its legal qualifications rather than relying solely on advertisements or pricing.</p>
+<h4>Article 42 — The Management Committee May Hire Professional Management Services</h4>
+<p>The Management Committee, Management Representative, or Unit Owners' Meeting may engage legally qualified management companies or management personnel.</p>
+<p><strong>Plain-English explanation</strong></p>
+<p>A condominium does not have to manage every operation using its own residents.</p>
+<p>It may outsource professional services.</p>
+<p>However, outsourcing does not eliminate the committee's own statutory responsibilities.</p>
+<p>For example, if a property management company fails to conduct proper fire-safety inspections, the committee may still have independent supervision and management obligations.</p>
+<h4>Article 43 — Responsibilities of Management Companies</h4>
+<p>Management companies must:</p>
+<ol>
+<li>Employ sufficient personnel with the required qualifications.</li>
+<li>Assign qualified personnel to perform their duties.</li>
+<li>Follow applicable management-service regulations.</li>
+<li>Supervise and evaluate their personnel.</li>
+</ol>
+<p><strong>Practical recommendation</strong></p>
+<p>When signing a management contract, request:</p>
+<ul>
+<li>Company registration and authorization documents.</li>
+<li>Qualifications of management personnel.</li>
+<li>Work schedules.</li>
+<li>Detailed service descriptions.</li>
+<li>Emergency response procedures.</li>
+<li>Insurance and liability provisions.</li>
+</ul>
+<h4>Article 44 — Management Personnel Employed by Management Companies</h4>
+<p>Personnel employed by management companies must:</p>
+<ul>
+<li>Perform only authorized types of work.</li>
+<li>Avoid lending or misusing professional certificates.</li>
+<li>Comply with applicable restrictions on simultaneous employment.</li>
+<li>Participate in required professional training.</li>
+</ul>
+<h4>Article 45 — Other Management Service Personnel</h4>
+<p>Management personnel who do not fall within Article 44 must also obtain the appropriate qualifications, perform authorized services, and participate in required training.</p>
+<h4>Article 46 — Regulations Governing the Management Service Industry</h4>
+<p>This article authorizes the central competent authority to establish further rules concerning:</p>
+<ul>
+<li>Company qualifications.</li>
+<li>Personnel training.</li>
+<li>Authorized service categories.</li>
+<li>Professional responsibilities.</li>
+<li>Other administrative requirements.</li>
+</ul>
+<p><strong>Practical significance</strong></p>
+<p>Condominium management is not simply a matter of hiring a security guard to sit at the reception desk.</p>
+<p>It involves professional knowledge of fire safety, building maintenance, financial administration, mechanical systems, and public safety.</p>
+<hr>
+<h4>Part VI. Chapter 5 — Penalties (Articles 47–52)</h4>
+<p>This chapter establishes administrative penalties for violations of the Act.</p>
+<p>It is important to distinguish three different authorities:</p>
+<ul>
+<li>The Management Committee may issue notices, request compliance, and pursue lawful remedies.</li>
+<li>Government authorities impose administrative penalties.</li>
+<li>Courts determine civil and criminal liability through judicial procedures.</li>
+</ul>
+<p>The Management Committee itself does not possess unlimited authority to fine residents.</p>
+<h4>Article 47 — Penalties for Certain Resident Violations</h4>
+<p>The applicable fine ranges from NT$3,000 to NT$15,000.</p>
+<p>The competent authority may require correction and impose repeated penalties if the violation continues.</p>
+<p>Relevant violations include:</p>
+<ol>
+<li>Failure by a convening person or developer to fulfill certain statutory meeting obligations.</li>
+<li>Violations of Article 16, Paragraph 1, involving pollution, noise, or similar disturbances.</li>
+<li>Failure to cooperate with necessary maintenance under Article 6 after the competent authority has issued a corrective notice.</li>
+</ol>
+<p><strong>Example</strong></p>
+<p>A resident repeatedly creates serious noise.</p>
+<p>After the matter has been documented and the appropriate procedures have been followed, evidence may be submitted to the local competent authority for investigation.</p>
+<h4>Article 48 — Penalties for Failure to Fulfill Management Responsibilities</h4>
+<p>The applicable fine ranges from NT$1,000 to NT$5,000.</p>
+<p>Corrective orders and repeated penalties may also apply.</p>
+<p>Relevant circumstances include:</p>
+<ul>
+<li>Failure to fulfill certain insurance-related responsibilities.</li>
+<li>Failure to undertake legally required procedures concerning seriously noncompliant residents.</li>
+<li>Unjustified refusal to allow lawful inspection of documents.</li>
+<li>Failure to perform important management and financial duties in a way that seriously affects residents' interests.</li>
+</ul>
+<p><strong>Practical significance</strong></p>
+<p>A chairperson cannot simply perform the tasks they personally prefer.</p>
+<p>The law also imposes affirmative management obligations.</p>
+<h4>Article 49 — Penalties for Serious Violations</h4>
+<p>The applicable fine ranges from NT$40,000 to NT$200,000.</p>
+<p>The competent authority may require correction and impose repeated penalties if violations continue.</p>
+<p>Relevant violations include:</p>
+<table border="1">
+<thead>
+<tr>
+<th>Violation</th>
+<th>Relevant article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Use of private property that interferes with normal building use</td>
+<td>Article 5</td>
+</tr>
+<tr>
+<td>Unauthorized alteration of exterior facilities</td>
+<td>Article 8</td>
+</tr>
+<tr>
+<td>Improper use of common areas</td>
+<td>Article 9</td>
+</tr>
+<tr>
+<td>Unauthorized change of building use</td>
+<td>Article 15</td>
+</tr>
+<tr>
+<td>Obstruction of common passages or damage to structural components</td>
+<td>Article 16</td>
+</tr>
+<tr>
+<td>Failure to obtain required hazardous-business insurance</td>
+<td>Article 17</td>
+</tr>
+<tr>
+<td>Failure to make required common-fund contributions</td>
+<td>Article 18</td>
+</tr>
+<tr>
+<td>Failure to disclose financial records or transfer management records</td>
+<td>Article 20</td>
+</tr>
+<tr>
+<td>Developer's failure to transfer common facilities</td>
+<td>Articles 57 and 58</td>
+</tr>
+</tbody>
+</table>
+<p>Where certain commercial-use violations result in death or serious injury, criminal liability may also arise under the relevant statutory conditions.</p>
+<h4>Article 49-1 — Penalties for Dangerous Older Buildings Without Management Organizations</h4>
+<p>If a condominium identified by the competent authority as potentially dangerous fails to establish a Management Committee or appoint a Management Representative within the required period, the applicable penalty may range from NT$40,000 to NT$200,000 per exclusive-use unit.</p>
+<p>The purpose is to prevent dangerous older buildings from remaining unmanaged.</p>
+<h4>Article 50 — Unauthorized Provision of Management Services</h4>
+<p>A person or company conducting regulated condominium management services without the required registration or professional authorization may be ordered to stop operating or providing services.</p>
+<p>The applicable fine may range from NT$40,000 to NT$200,000.</p>
+<h4>Article 51 — Violations by Management Companies and Personnel</h4>
+<p>If a management company violates Article 43, the competent authority may order correction.</p>
+<p>Failure to comply may result in:</p>
+<ul>
+<li>Suspension of business.</li>
+<li>Revocation of authorization or registration.</li>
+<li>A fine ranging from NT$30,000 to NT$150,000.</li>
+</ul>
+<p>Management personnel who violate Articles 44 or 45 may also face revocation of certification, suspension of professional activities, or fines.</p>
+<h4>Article 52 — Enforcement of Unpaid Administrative Fines</h4>
+<p>If a person fails to pay a legally imposed administrative fine by the required deadline, the competent authority may refer the matter for compulsory enforcement.</p>
+<hr>
+<h4>Part VII. Chapter 6 — Supplementary Provisions (Articles 53–63)</h4>
+<p>This chapter deals with special condominium arrangements, older buildings, developer handovers, and government assistance.</p>
+<h4>Article 53 — Application to Large Residential Communities</h4>
+<p>Some residential communities consist of several separate buildings rather than a single apartment tower.</p>
+<p>If their shared facilities and management arrangements are inseparable, the Act may apply to them accordingly.</p>
+<p>Examples include multiple residential buildings sharing:</p>
+<ul>
+<li>Main entrances.</li>
+<li>Internal roads.</li>
+<li>Fire protection facilities.</li>
+<li>Common utilities.</li>
+<li>Management offices.</li>
+</ul>
+<h4>Article 54 — Written Notices for Statutory Demands</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Where the law requires a formal demand or notice, it should generally be made in writing.</p>
+<p>A casual verbal statement in an elevator is not necessarily sufficient to satisfy a statutory notice requirement.</p>
+<p>Recommended methods include:</p>
+<ul>
+<li>Registered mail.</li>
+<li>Certified letters.</li>
+<li>Other written methods that provide evidence of delivery.</li>
+</ul>
+<h4>Article 55 — Older Condominiums Must Also Establish Management Organizations</h4>
+<p>This article addresses condominiums whose construction permits were issued before the Act took effect.</p>
+<p>Older buildings are also required to establish a Management Committee or appoint a Management Representative and comply with applicable reporting requirements.</p>
+<p>Before formal bylaws are adopted, the statutory framework and relevant model bylaws may apply.</p>
+<p><strong>Practical significance</strong></p>
+<p>A building constructed in the 1970s, 1980s, or earlier is not automatically exempt from condominium management requirements.</p>
+<h4>Article 56 — Developers Must Provide Building Drawings and Draft Bylaws</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>When applying for a construction permit, developers must provide relevant documentation, including:</p>
+<ul>
+<li>Drawings of exclusive-use portions.</li>
+<li>Drawings of common areas.</li>
+<li>Drawings of designated exclusive-use areas.</li>
+<li>Drawings of designated common-use areas.</li>
+<li>Draft condominium bylaws.</li>
+</ul>
+<p>Completed buildings and ownership registrations must comply with applicable statutory requirements.</p>
+<p>These documents are important when determining the legal status of disputed spaces.</p>
+<p><strong>Advice for purchasers</strong></p>
+<p>If a developer or real estate agent says that a particular area is exclusively yours, do not assume that it is legally privately owned.</p>
+<p>Check the ownership registration, completion drawings, and condominium bylaws.</p>
+<h4>Article 57 — Developers Must Properly Transfer Common Facilities and Documentation</h4>
+<p>This is one of the most important provisions governing developer responsibilities after construction.</p>
+<p>Developers must transfer relevant items, including:</p>
+<ol>
+<li>Common areas and designated common-use areas.</li>
+<li>Attached facilities and equipment.</li>
+<li>Equipment operation and maintenance manuals.</li>
+<li>Supplier and manufacturer information.</li>
+<li>Copies of occupancy permits.</li>
+<li>Completion drawings.</li>
+<li>Water, electricity, and mechanical system drawings.</li>
+<li>Fire protection equipment and piping drawings.</li>
+</ol>
+<p>Within the statutory period after the Management Committee is established or a Management Representative is appointed, the developer must cooperate with the required inspection and handover process involving the competent authority and the management organization.</p>
+<p>If equipment fails inspection or has apparent defects, the committee may report the matter to the competent authority.</p>
+<p>Where the developer is responsible, the authority may order repair or improvement.</p>
+<p><strong>Practical recommendation</strong></p>
+<p>A proper handover involves much more than handing over apartment keys.</p>
+<p>Inspect:</p>
+<ul>
+<li>Elevators.</li>
+<li>Fire protection equipment.</li>
+<li>Emergency generators.</li>
+<li>Water pumps.</li>
+<li>Sewage treatment facilities.</li>
+<li>Common lighting.</li>
+<li>Access-control systems.</li>
+<li>Basement drainage.</li>
+<li>Rooftop waterproofing.</li>
+<li>Common piping systems.</li>
+</ul>
+<p>Prepare photographs, inspection reports, and a list of outstanding defects.</p>
+<h4>Article 58 — Developers Cannot Illegally Sell Common Facilities</h4>
+<p>Developers must comply with the statutory restrictions concerning sales and ownership arrangements.</p>
+<p>They cannot illegally sell or establish private rights over legally required common areas, statutory parking spaces, disaster-prevention facilities, or other common property in ways that infringe upon other owners' rights.</p>
+<p><strong>Example</strong></p>
+<p>A developer sells an area that is legally required to remain available for common use as if it were privately owned by one purchaser.</p>
+<p>Such conduct may violate this article.</p>
+<p>However, the legal status must be determined by examining registration records, occupancy permits, and applicable bylaws rather than relying solely on advertising or sales descriptions.</p>
+<h4>Article 59 — Residents May Report Violations to Competent Authorities</h4>
+<p>Where developers, construction companies, residents, Management Representatives, chairpersons, or committee members commit violations covered by Articles 47, 48, or 49, owners and interested parties may submit reports to the competent authority.</p>
+<p><strong>Recommended evidence</strong></p>
+<p>A report should include:</p>
+<ul>
+<li>Date and time.</li>
+<li>Location.</li>
+<li>Description of the violation.</li>
+<li>Photographs or videos.</li>
+<li>Relevant meeting minutes.</li>
+<li>Notices or written demands issued by the committee.</li>
+</ul>
+<h4>Article 59-1 — Government Condominium Dispute Mediation Committees</h4>
+<p><strong>Plain-English explanation</strong></p>
+<p>Residents do not necessarily need to begin with court litigation.</p>
+<p>Local governments may establish condominium dispute mediation committees consisting of experts, scholars, architects, lawyers, and relevant government personnel.</p>
+<p>This provides a potentially less expensive dispute-resolution option.</p>
+<p>Suitable issues may include:</p>
+<ul>
+<li>Water leakage responsibility.</li>
+<li>Use of common areas.</li>
+<li>Allocation of management fees.</li>
+<li>Management Committee authority.</li>
+<li>Condominium bylaws.</li>
+<li>Common-facility maintenance.</li>
+</ul>
+<p>Mediation is not automatically equivalent to a court judgment.</p>
+<p>Its legal effect depends on the applicable mediation system and whether the parties reach a legally valid agreement.</p>
+<h4>Article 60 — Official Model Condominium Bylaws</h4>
+<p>The central competent authority may establish model condominium bylaws for communities to use as references.</p>
+<p>Newly established management committees should consider using the official model bylaws as a starting point and adapting them to the building's actual circumstances.</p>
+<h4>Article 61 — Delegation of Certain Administrative Responsibilities</h4>
+<p>Certain administrative responsibilities may be delegated or assigned to local township, town, city, or district offices.</p>
+<p>This allows residents to handle some administrative matters through local government offices rather than always approaching the county or municipal government directly.</p>
+<h4>Article 62 — Enforcement Rules</h4>
+<p>This article authorizes the central competent authority to establish enforcement rules supplementing the Act.</p>
+<p>These rules provide additional procedures and administrative details necessary for implementation.</p>
+<h4>Article 63 — Effective Date</h4>
+<p>This article establishes that the Act takes effect from the date of promulgation.</p>
+<hr>
+<h4>Part VIII. Important Taiwanese Court Decisions and Judicial Interpretations</h4>
+<p>Statutory provisions provide the legal framework, but judicial decisions determine how the law is applied in specific disputes.</p>
+<p>The following cases were identified in the preceding research as representative examples.</p>
+<p>They should not be interpreted as an exhaustive collection of all Taiwanese condominium cases.</p>
+<p>Individual judgments must be read in their full factual and procedural context.</p>
+<h4>Case 1 — Who Is Responsible for Rooftop Leakage?</h4>
+<p><strong>Taipei District Court, Civil Judgment No. 108-Su-705</strong></p>
+<p>Subject: Rooftop waterproofing and repair responsibilities.</p>
+<p>The case involved responsibility for water leakage from a rooftop area.</p>
+<p>The court examined the condominium's existing bylaws and found that the rooftop area, except for certain shared facilities such as the stairwell, had been designated for the use and management of the top-floor resident.</p>
+<p>The court therefore considered the designated exclusive-use arrangement when determining the relevant maintenance responsibilities.</p>
+<p><strong>Important implications</strong></p>
+<ol>
+<li>Common ownership does not automatically mean that all repair costs must always be shared equally.</li>
+<li>The condominium bylaws must be examined to determine the nature of designated exclusive-use arrangements.</li>
+<li>The right to use a rooftop does not automatically authorize alterations to its structure.</li>
+<li>Repair responsibility depends on the actual agreement, cause of damage, and relevant evidence.</li>
+</ol>
+<p><strong>Practical advice</strong></p>
+<p>Before purchasing a top-floor apartment, verify:</p>
+<ul>
+<li>Whether the rooftop is designated for exclusive use.</li>
+<li>Who maintains the waterproofing system.</li>
+<li>Who repairs parapet walls.</li>
+<li>Who maintains common drainage pipes.</li>
+<li>Who pays for deterioration caused by natural aging.</li>
+<li>Who pays for damage caused by individual construction work.</li>
+</ul>
+<p>Do not rely solely on a real estate agent's statement that all rooftop leakage is the top-floor owner's responsibility.</p>
+<h4>Case 2 — Common Rooftop Leakage and Building Defects</h4>
+<p><strong>Taipei Summary Court, Civil Judgment No. 112-Bei-Jian-1866</strong></p>
+<p>Subject: Rooftop waterproofing, exterior-wall cracks, and water leakage.</p>
+<p>The case involved defects in rooftop waterproofing and exterior walls that caused water to enter an apartment below.</p>
+<p>Based on professional inspection and technical evidence, the court considered the failure of the rooftop waterproofing system and cracks in the exterior wall.</p>
+<p>The court treated the relevant components as common areas and examined Articles 10 and 11 when considering maintenance responsibility and cost allocation.</p>
+<p><strong>Important implications</strong></p>
+<p>The location where water appears does not necessarily identify the person legally responsible.</p>
+<p>Likewise, the fact that water originates from an upstairs area does not automatically mean that the upstairs resident must pay compensation.</p>
+<p>The cause must be identified.</p>
+<p>Possible causes include:</p>
+<ul>
+<li>Leakage from common pipes.</li>
+<li>Leakage from private pipes.</li>
+<li>Floor-structure cracks.</li>
+<li>Rooftop waterproofing failure.</li>
+<li>Exterior-wall leakage.</li>
+<li>Damage caused by renovation work.</li>
+</ul>
+<p><strong>Recommended approach</strong></p>
+<p>When leakage occurs, identifying its source is usually more productive than immediately arguing about who should pay.</p>
+<p>Professional inspection or an expert report may be necessary.</p>
+<h4>Case 3 — Management-Fee Allocation and Fairness</h4>
+<p><strong>Kaohsiung District Court, Summary Court Civil Judgment No. 112-Xiong-Jian-1837</strong></p>
+<p>Subject: Allocation of management fees and common-area repair costs.</p>
+<p>The case involved disputes over management fees and maintenance expenses.</p>
+<p>The court referred to relevant Supreme Court principles concerning the allocation of common-area expenses according to ownership interests.</p>
+<p>However, different allocation arrangements may be established through valid condominium bylaws or Unit Owners' Meeting resolutions.</p>
+<p>Such arrangements must still satisfy the principle of fairness.</p>
+<p><strong>Important considerations</strong></p>
+<p>When evaluating a disputed expense allocation, consider:</p>
+<ul>
+<li>How much benefit does the entire community receive?</li>
+<li>How much burden does the arrangement impose on a particular owner?</li>
+<li>Is there a reasonable basis for the allocation?</li>
+<li>Is the decision primarily intended to disadvantage a particular resident?</li>
+</ul>
+<p><strong>Important conclusion</strong></p>
+<p>Majority voting is not unlimited authority.</p>
+<p>Courts may examine whether a condominium resolution violates fairness, good faith, or the prohibition against abuse of rights.</p>
+<p>This is particularly relevant to management-fee adjustments, parking expenses, and common-equipment costs.</p>
+<h4>Case 4 — Can an Improperly Adopted Unit Owners' Meeting Resolution Be Revoked?</h4>
+<p><strong>Supreme Court, Civil Judgment No. 92-Tai-Shang-2517</strong></p>
+<p>This decision has been cited in discussions of condominium meeting procedures.</p>
+<p>The court recognized that the Unit Owners' Meeting is the condominium's principal decision-making body.</p>
+<p>Where the convening procedure or method of adopting a resolution violates legislation or the bylaws, Article 56 of the Civil Code may apply through Article 1, Paragraph 2, of the Condominium Administration Act.</p>
+<p>However, a meeting convened by a person who has no legal authority to convene it may raise a more fundamental issue: the resolution may be considered nonexistent rather than merely procedurally defective.</p>
+<p><strong>Important distinctions</strong></p>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Potential legal consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Improper meeting notice</td>
+<td>Resolution may be subject to revocation</td>
+</tr>
+<tr>
+<td>Illegal voting procedure</td>
+<td>Resolution may be subject to revocation</td>
+</tr>
+<tr>
+<td>Resolution violating mandatory statutory provisions</td>
+<td>Resolution may be invalid</td>
+</tr>
+<tr>
+<td>Meeting convened by someone with no legal authority</td>
+<td>Resolution may be considered nonexistent</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Important warning</strong></p>
+<p>Under the relevant Civil Code provisions, an owner attending a meeting should raise objections to improper convening procedures or voting methods at the meeting itself.</p>
+<p>A legal challenge to revoke a resolution may also be subject to a three-month statutory period.</p>
+<h4>Case 5 — Majority Decisions Cannot Unfairly Target Individual Residents</h4>
+<p><strong>Taichung District Court, Civil Judgment No. 111-Su-3318</strong></p>
+<p>Subject: Management-fee decisions and unequal treatment.</p>
+<p>The case involved condominium decisions imposing financial burdens on particular residents.</p>
+<p>The court emphasized that management fees may be established through Unit Owners' Meeting resolutions, but the allocation must still satisfy fairness requirements.</p>
+<p>The judgment referred to Supreme Court Civil Judgment No. 97-Tai-Shang-2347.</p>
+<p>The relevant principle is that a majority decision may constitute an abuse of rights if the collective benefit is minimal while a particular owner suffers substantial and unreasonable harm.</p>
+<p><strong>Practical significance</strong></p>
+<p>Suppose a resident disagrees with the chairperson.</p>
+<p>The community then votes to triple that resident's management fee while leaving everyone else's fees unchanged.</p>
+<p>Even if the resolution passes, it is not automatically lawful.</p>
+<p>The court may examine its reasonableness and whether it violates Article 148 of the Civil Code.</p>
+<h4>Case 6 — Failure to Object to Procedural Defects at a Meeting</h4>
+<p><strong>New Taipei District Court, Civil Judgment No. 111-Su-1402</strong></p>
+<p>The court recognized that Article 56 of the Civil Code may apply to Unit Owners' Meetings.</p>
+<p>Where an owner attends a meeting but fails to object at the time to an unlawful convening procedure or voting method, the owner may lose the ability to rely on that particular procedural defect as grounds for revocation.</p>
+<p><strong>Practical advice</strong></p>
+<p>If you attend a Unit Owners' Meeting and discover:</p>
+<ul>
+<li>A major motion that was not included in the notice.</li>
+<li>Invalid proxy documents.</li>
+<li>An improper voting procedure.</li>
+<li>Incorrect attendance or voting calculations.</li>
+</ul>
+<p>Raise the objection immediately.</p>
+<p>Request that it be recorded in the official meeting minutes.</p>
+<p>Do not wait several months before raising the issue.</p>
+<h4>Case 7 — Meetings Convened Without Legal Authority</h4>
+<p><strong>Tainan District Court, Civil Judgment No. 113-Jian-Shang-29 (2025)</strong></p>
+<p>The judgment discussed the principles established in Supreme Court Civil Judgment No. 92-Tai-Shang-2517.</p>
+<p>Where a Unit Owners' Meeting is convened by someone who lacks legal authority, the meeting may fail to satisfy the legal requirements for a valid meeting.</p>
+<p>This is different from an ordinary procedural defect.</p>
+<p><strong>Practical significance</strong></p>
+<p>A resident cannot simply post a notice and claim that the resulting meeting has the legal effect of a Unit Owners' Meeting.</p>
+<p>The convening person's identity, authority, and legal qualifications must first be established.</p>
+<h4>Additional Judicial Decisions Worth Reviewing</h4>
+<h4>1. New Taipei District Court, Civil Judgment No. 113-Su-238 (2024)</h4>
+<p>This case involved meeting procedures, notices, meeting minutes, and amendments to condominium bylaws.</p>
+<p>The court distinguished among:</p>
+<ul>
+<li>Procedural defects that may justify revocation.</li>
+<li>Resolutions that are invalid because they violate mandatory legal provisions.</li>
+<li>Resolutions that are legally nonexistent.</li>
+</ul>
+<p>The case illustrates why meeting notices, agendas, attendance sheets, proxies, and voting records must be properly preserved.</p>
+<h4>2. Taipei District Court, Civil Judgment No. 112-Su-4754 (2024)</h4>
+<p>This case concerned condominium bylaws and changes to management fees for underground parking spaces.</p>
+<p>The court recognized that condominium communities generally enjoy private autonomy when establishing and amending bylaws.</p>
+<p>However, that autonomy remains subject to mandatory and prohibitory legal provisions.</p>
+<p>This is relevant to disputes involving parking spaces, management fees, and designated exclusive-use rights.</p>
+<hr>
+<h4>Part IX. Ten Important Legal Principles Derived from These Cases</h4>
+<table border="1">
+<thead>
+<tr>
+<th>No.</th>
+<th>Legal principle</th>
+<th>Practical meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Exclusive-use and common areas must be distinguished</td>
+<td>Common areas cannot simply be treated as private property</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Designated exclusive use must be supported by the relevant bylaws</td>
+<td>Longstanding informal use does not automatically establish legal rights</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Repair responsibility depends on the actual cause of damage</td>
+<td>Upstairs residents are not automatically liable for every leak</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Common facilities generally require shared maintenance</td>
+<td>The management committee cannot simply ignore common-area defects</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Residents responsible for damage must bear appropriate responsibility</td>
+<td>Individual negligence should not automatically be charged to everyone</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Majority voting is limited by fairness principles</td>
+<td>The majority cannot arbitrarily disadvantage minorities</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Unit Owners' Meetings must be lawfully convened</td>
+<td>Unauthorized individuals cannot create valid meetings</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Procedural defects may result in revocation</td>
+<td>Meeting notices and voting procedures matter</td>
+</tr>
+<tr>
+<td>9</td>
+<td>The management committee must provide financial transparency</td>
+<td>Residents have rights to understand common-fund management</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Developers have statutory handover responsibilities</td>
+<td>Handover involves common facilities and equipment, not merely apartment keys</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h4>Part X. Twelve Common Condominium Problems in Taiwan and Practical Solutions</h4>
+<p>The previous sections explained the legal provisions and judicial principles.</p>
+<p>This section applies them to ordinary residential life.</p>
+<p>A good condominium management system should not wait until residents begin litigation.</p>
+<p>It should establish simple, affordable, and documented procedures before problems become serious.</p>
+<h4>1. Secondhand Smoke and Smoking by Neighbors</h4>
+<p>Secondhand smoke is an important issue in densely populated modern residential buildings.</p>
+<p><strong>Relevant legal provisions:</strong> Articles 5, 6, and 16, together with relevant Civil Code provisions, including Articles 184 and 793 where applicable.</p>
+<p>A four-level approach is recommended.</p>
+<p><strong>Level 1: Smoke-free common areas</strong></p>
+<p>Establish appropriate smoke-free rules for:</p>
+<ul>
+<li>Elevators.</li>
+<li>Stairways.</li>
+<li>Corridors.</li>
+<li>Management offices.</li>
+<li>Underground areas.</li>
+<li>Other legally restricted locations.</li>
+</ul>
+<p><strong>Level 2: Pollution records</strong></p>
+<p>Record:</p>
+<ul>
+<li>Date.</li>
+<li>Time.</li>
+<li>Duration.</li>
+<li>Location where smoke enters.</li>
+<li>Effects on the affected apartment.</li>
+</ul>
+<p><strong>Level 3: Building protection</strong></p>
+<p>Possible improvements include:</p>
+<ul>
+<li>Installing weatherstripping around entrance doors.</li>
+<li>Sealing gaps around pipes and wall penetrations.</li>
+<li>Inspecting ventilation shafts.</li>
+<li>Improving window and door airtightness.</li>
+<li>Using appropriately selected indoor air-cleaning equipment.</li>
+</ul>
+<p><strong>Level 4: Formal legal procedures</strong></p>
+<p>If exposure continues, residents may request management-committee intervention, report the matter to relevant local authorities, and consider civil remedies where legally justified.</p>
+<p><strong>Important technical note</strong></p>
+<p>Air purifiers can reduce certain indoor pollutants but cannot replace source control.</p>
+<p>HEPA filters primarily capture airborne particles, while activated carbon can help adsorb certain gases and odors.</p>
+<p>Neither completely replaces smoking restrictions and improvements to building airtightness.</p>
+<h4>2. Water Leakage Between Upstairs and Downstairs Apartments</h4>
+<p><strong>Relevant provisions:</strong> Articles 6, 10, 11, and 12.</p>
+<p>Recommended procedure:</p>
+<ol>
+<li>Photograph the leakage immediately.</li>
+<li>Notify the management committee.</li>
+<li>Identify the actual source.</li>
+<li>Determine whether the affected pipe or structure is private or common property.</li>
+<li>Arrange professional inspection.</li>
+<li>Establish repair and compensation responsibility.</li>
+<li>Verify the effectiveness of the repair.</li>
+</ol>
+<p>Do not automatically assume that the upstairs resident is responsible before identifying the cause.</p>
+<h4>3. Shoes, Cabinets, and Objects in Common Corridors</h4>
+<p><strong>Relevant provisions:</strong> Articles 7 and 16.</p>
+<p>Recommended rules:</p>
+<ul>
+<li>Do not install private shoe cabinets in common corridors.</li>
+<li>Do not store cardboard boxes or furniture in shared passages.</li>
+<li>Do not obstruct emergency escape routes.</li>
+<li>Issue written improvement notices.</li>
+<li>Use lawful enforcement procedures when violations continue.</li>
+</ul>
+<p>Blocked emergency routes should be treated as public-safety issues, not merely disagreements about household habits.</p>
+<h4>4. Parking-Space Occupation and Usage Disputes</h4>
+<p><strong>Relevant provisions:</strong> Articles 3, 7, 9, 23, and 58.</p>
+<p>First determine whether the parking space is:</p>
+<ul>
+<li>Independently owned property.</li>
+<li>A designated exclusive-use portion of common property.</li>
+<li>A legally required parking space.</li>
+<li>Another form of lawful usage right.</li>
+</ul>
+<p>These arrangements have different legal characteristics.</p>
+<p>The community should maintain clear records of parking rights, users, management fees, and maintenance responsibilities.</p>
+<h4>5. Barking Dogs, Pet Waste, and Elevator Use</h4>
+<p><strong>Relevant provisions:</strong> Articles 16 and 23.</p>
+<p>Recommended measures:</p>
+<ul>
+<li>Use leashes in common areas.</li>
+<li>Clean up animal waste immediately.</li>
+<li>Prevent prolonged and excessive barking.</li>
+<li>Provide appropriate cleaning facilities where necessary.</li>
+<li>Establish reasonable common-area pet regulations.</li>
+</ul>
+<p>Pet-related disagreements should not become personal attacks between residents.</p>
+<h4>6. Long-Term Nonpayment of Management Fees</h4>
+<p><strong>Relevant provisions:</strong> Articles 18, 20, 21, and 22.</p>
+<p>Recommended procedures:</p>
+<ul>
+<li>Publish monthly financial statements.</li>
+<li>Maintain payment records for each unit.</li>
+<li>Send formal written demands when payments are overdue.</li>
+<li>File legal claims when statutory requirements are met.</li>
+<li>Seek compulsory enforcement where appropriate.</li>
+</ul>
+<p>Do not independently disconnect utilities or block access to the building.</p>
+<h4>7. Management Committee Refuses to Disclose Financial Records</h4>
+<p><strong>Relevant provisions:</strong> Articles 20, 35, 36, 48, and 49.</p>
+<p>Recommended minimum financial transparency standards:</p>
+<ul>
+<li>Publish monthly management-fee income and expenses.</li>
+<li>Publish the common-fund balance.</li>
+<li>Preserve invoices and contracts for every significant expense.</li>
+<li>Disclose quotations and acceptance results for major construction projects.</li>
+<li>Prepare annual financial statements.</li>
+<li>Transfer bank records, seals, and accounting documents when the committee changes.</li>
+</ul>
+<p>The chairperson and treasurer should not have unrestricted individual control over all financial assets and official seals.</p>
+<h4>8. Management Committee Independently Approves Major Construction</h4>
+<p><strong>Relevant provisions:</strong> Articles 11, 29, 36, and 37.</p>
+<p>Clearly distinguish:</p>
+<ul>
+<li>Routine minor repairs.</li>
+<li>Emergency repairs.</li>
+<li>Major repairs and improvements.</li>
+</ul>
+<p>Major projects should follow the applicable Unit Owners' Meeting resolutions and condominium bylaws.</p>
+<h4>9. Disputes About Elections and Unit Owners' Meeting Resolutions</h4>
+<p><strong>Relevant provisions:</strong> Articles 25–35.</p>
+<p>The most effective solution is to establish a standardized meeting procedure:</p>
+<ul>
+<li>Confirm the legal authority to convene the meeting.</li>
+<li>Deliver written notices at least ten days in advance where required.</li>
+<li>Publish the agenda.</li>
+<li>Verify proxy documents.</li>
+<li>Confirm attendance and ownership interests.</li>
+<li>Calculate voting thresholds correctly.</li>
+<li>Preserve attendance sheets.</li>
+<li>Preserve meeting minutes.</li>
+<li>Deliver meeting minutes within fifteen days.</li>
+</ul>
+<h4>10. Elevator Failures and Aging Common Equipment</h4>
+<p><strong>Relevant provisions:</strong> Articles 10, 11, 36, and 57.</p>
+<p>Establish a preventive-maintenance system.</p>
+<table border="1">
+<thead>
+<tr>
+<th>Equipment</th>
+<th>Maintenance priorities</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Elevators</td>
+<td>Regular inspection and servicing</td>
+</tr>
+<tr>
+<td>Fire equipment</td>
+<td>Statutory inspection and reporting</td>
+</tr>
+<tr>
+<td>Generators</td>
+<td>Periodic operational testing</td>
+</tr>
+<tr>
+<td>Water pumps</td>
+<td>Water-level and operational checks</td>
+</tr>
+<tr>
+<td>Basement drainage</td>
+<td>Regular cleaning</td>
+</tr>
+<tr>
+<td>Rooftop waterproofing</td>
+<td>Periodic inspections</td>
+</tr>
+<tr>
+<td>Exterior walls</td>
+<td>Inspection for cracks and falling materials</td>
+</tr>
+<tr>
+<td>Access-control systems</td>
+<td>Equipment maintenance and personal-data protection</td>
+</tr>
+</tbody>
+</table>
+<h4>11. Surveillance Cameras and Residents' Privacy</h4>
+<p><strong>Relevant provisions:</strong> Article 36 and the Personal Data Protection Act.</p>
+<p>Surveillance cameras may be used to improve security, but management personnel should not freely access, download, or distribute residents' footage.</p>
+<p>Recommended rules include:</p>
+<ul>
+<li>Purpose of camera installation.</li>
+<li>Video retention periods.</li>
+<li>Access request procedures.</li>
+<li>Authorized personnel.</li>
+<li>Procedures for handling information leaks.</li>
+<li>Lawful disclosure to police and judicial authorities.</li>
+</ul>
+<h4>12. Older Buildings Without a Management Committee</h4>
+<p><strong>Relevant provisions:</strong> Articles 25, 29, 29-1, and 55.</p>
+<p>Recommended steps:</p>
+<ol>
+<li>Identify an appropriate person to convene the meeting.</li>
+<li>Prepare the unit-owner register.</li>
+<li>Convene a Unit Owners' Meeting.</li>
+<li>Establish a Management Committee or appoint a Management Representative.</li>
+<li>Complete the required reporting procedures.</li>
+</ol>
+<p>If residents cannot successfully appoint a convening person, they may apply to the competent local authority for the appointment of an interim convening person under the applicable statutory procedures.</p>
+<p>This is much better than leaving the building without responsible management for years.</p>
+<hr>
+<h4>Part XI. The Most Important Institutional Improvement: Moving from Personal Rule to Systematic Management</h4>
+<p>A review of the legislation and judicial decisions reveals that many condominium problems in Taiwan are not caused by an absence of laws.</p>
+<p>They arise because communities lack simple and consistently implemented management systems.</p>
+<p>Some buildings depend entirely on a personally committed chairperson.</p>
+<p>Others rely heavily on property management companies.</p>
+<p>Some communities suffer from distrust among residents, making even legally valid management arrangements difficult to implement.</p>
+<p>Six institutional improvements are recommended.</p>
+<h4>1. Establish a Digital Community Management Database</h4>
+<p>Every condominium should preserve:</p>
+<ul>
+<li>Building completion drawings.</li>
+<li>Occupancy permits.</li>
+<li>Plumbing and piping plans.</li>
+<li>Fire-safety equipment records.</li>
+<li>Elevator maintenance records.</li>
+<li>Common-fund records.</li>
+<li>Historical meeting minutes.</li>
+<li>Condominium bylaws and amendments.</li>
+<li>Common-facility repair records.</li>
+</ul>
+<p>These records should not exist only in the personal computer or private filing cabinet of a particular chairperson.</p>
+<h4>2. Establish a Transparent Financial System</h4>
+<p>Every community income and expense should be traceable.</p>
+<p>A basic spreadsheet, cloud document, or simple condominium management application may be sufficient.</p>
+<p>An expensive property-management system is not always necessary.</p>
+<h4>3. Establish a Resident Complaint and Reporting System</h4>
+<p>Residents should be able to report problems through a computer or mobile device.</p>
+<p>Examples include:</p>
+<ul>
+<li>Water leakage.</li>
+<li>Noise.</li>
+<li>Secondhand smoke.</li>
+<li>Common-facility failures.</li>
+<li>Garbage and pollution.</li>
+<li>Pet-related problems.</li>
+<li>Public-safety concerns.</li>
+</ul>
+<p>Each report should receive:</p>
+<ul>
+<li>A case number.</li>
+<li>An assigned responsible person.</li>
+<li>A reporting date.</li>
+<li>A handling record.</li>
+<li>A final outcome.</li>
+</ul>
+<h4>4. Establish Dual Supervision for Major Expenses</h4>
+<p>Recommended responsibilities:</p>
+<ul>
+<li>Chairperson: General management.</li>
+<li>Treasurer: Financial administration.</li>
+<li>Supervisors: Independent oversight.</li>
+<li>Major construction: Approval through the Unit Owners' Meeting.</li>
+<li>Payments and acceptance inspections: Separate documentation.</li>
+</ul>
+<p>This reduces the risk of fraud and conflicts of interest.</p>
+<h4>5. Establish Preventive Maintenance</h4>
+<p>Do not wait until elevators fail, roofs leak, or fire-safety equipment becomes unusable before arranging funding.</p>
+<p>Prepare annual maintenance budgets and estimate future replacement costs according to the expected service life of equipment.</p>
+<h4>6. Establish a Graduated Dispute-Resolution System</h4>
+<p><strong>Recommended condominium dispute-resolution process</strong></p>
+<p><strong>Stage 1: Communication between residents</strong></p>
+<p>Establish the facts and avoid misunderstandings.</p>
+<p><strong>Stage 2: Management Committee coordination</strong></p>
+<p>Keep written records and propose corrective measures.</p>
+<p><strong>Stage 3: Local-government mediation</strong></p>
+<p>Seek assistance from the relevant condominium dispute mediation committee.</p>
+<p><strong>Stage 4: Administrative enforcement</strong></p>
+<p>For matters governed by administrative legislation, request investigation by the competent government authority.</p>
+<p><strong>Stage 5: Court proceedings</strong></p>
+<p>For property rights, compensation, injunctions, or disputes over the validity of resolutions, seek appropriate judicial remedies.</p>
+<p>This approach helps prevent minor disagreements from immediately becoming expensive lawsuits.</p>
+<hr>
+<h4>Part XII. Which Authorities Should Residents Contact?</h4>
+<p>The following table provides a practical reference.</p>
+<table border="1">
+<thead>
+<tr>
+<th>Problem</th>
+<th>Suggested first point of contact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Management committee refuses to disclose accounts</td>
+<td>Written request to committee, local competent authority, or court</td>
+</tr>
+<tr>
+<td>Objects blocking common corridors</td>
+<td>Management committee, fire authority, building authority</td>
+</tr>
+<tr>
+<td>Serious noise</td>
+<td>Management committee, environmental protection authority, police where appropriate</td>
+</tr>
+<tr>
+<td>Secondhand smoke</td>
+<td>Management committee, relevant local health or other competent authority, civil court</td>
+</tr>
+<tr>
+<td>Water leakage</td>
+<td>Management committee, professional inspection service, civil court</td>
+</tr>
+<tr>
+<td>Illegal construction or renovation</td>
+<td>Building authority</td>
+</tr>
+<tr>
+<td>Defective fire equipment</td>
+<td>Fire authority</td>
+</tr>
+<tr>
+<td>Management Committee election dispute</td>
+<td>Local condominium administration authority or civil court</td>
+</tr>
+<tr>
+<td>Unpaid management fees</td>
+<td>Management committee and civil court</td>
+</tr>
+<tr>
+<td>Developer refuses to transfer common equipment</td>
+<td>Management committee, local competent authority, civil court</td>
+</tr>
+<tr>
+<td>Unauthorized occupation of common areas</td>
+<td>Management committee, building authority, civil court</td>
+</tr>
+<tr>
+<td>Serious public-facility safety concerns</td>
+<td>Management committee, building authority, and fire authority</td>
+</tr>
+</tbody>
+</table>
+<p>For actual cases, always verify the division of responsibilities of the relevant local government departments.</p>
+<p>Different types of disputes may fall under different authorities.</p>
+<hr>
+<h4>Part XIII. Final Legal Analysis: What Does the Condominium Administration Act Really Protect?</h4>
+<p>Since the Condominium Administration Act was enacted in 1995, Taiwan has gradually developed a legal system based on:</p>
+<ul>
+<li>Separate ownership of individual units.</li>
+<li>Shared ownership of common areas.</li>
+<li>Condominium management organizations.</li>
+<li>Community bylaws.</li>
+<li>Common funds.</li>
+</ul>
+<p>However, the most important question is not whether residents can use the law to punish their neighbors, or whether management committees can control everyone through majority voting.</p>
+<p>The real challenge is finding a reasonable balance between individual property rights and the interests of the entire residential community.</p>
+<p>Five fundamental principles deserve particular attention.</p>
+<h4>Principle 1: Owning an Apartment Does Not Give Someone the Right to Interfere with Others</h4>
+<p>Property rights are protected by law, but owners must also respect building safety, hygiene, residential peace, and the legitimate interests of others.</p>
+<h4>Principle 2: Common Areas Are Not Available for Unrestricted Private Use</h4>
+<p>Corridors, stairways, rooftops, exterior walls, and common facilities must be used according to legislation, condominium bylaws, and their intended purposes.</p>
+<h4>Principle 3: A Management Committee Is Not the Ruling Authority of the Community</h4>
+<p>It must implement lawful decisions, disclose financial information, and accept supervision.</p>
+<p>Management authority must not become personal power.</p>
+<h4>Principle 4: Majority Decisions Must Respect Fairness and Justice</h4>
+<p>A majority may make lawful decisions concerning common affairs, but it cannot arbitrarily deprive minority owners of their legitimate rights.</p>
+<h4>Principle 5: The Best Management System Prevents Problems Rather Than Merely Punishing Violations</h4>
+<p>Preventive measures should address:</p>
+<ul>
+<li>Building waterproofing.</li>
+<li>Fire-safety equipment.</li>
+<li>Plumbing maintenance.</li>
+<li>Secondhand smoke.</li>
+<li>Noise.</li>
+<li>Pets.</li>
+<li>Financial administration.</li>
+</ul>
+<p>Clear, transparent, and enforceable procedures should be established in advance.</p>
+<p>This also brings to mind an idea from the <em>Tao Te Ching</em>:</p>
+<p><strong>"Governing a great state is like cooking a small fish."</strong></p>
+<p>Good condominium management should not make residents feel constantly controlled by administrators.</p>
+<p>Instead, every resident should understand their rights, obligations, and the boundaries of shared living.</p>
+<p>When rules are clear, responsibilities are properly allocated, information is transparent, and reasonable dispute-resolution mechanisms exist, residents are more likely to respect one another.</p>
+<p><strong>The true value of a condominium is not determined by how tall the building is or how luxurious its facilities are. It is determined by whether dozens or hundreds of different households can maintain a safe, clean, peaceful, fair, and mutually respectful living environment over many years.</strong></p>
+<hr>
+<h4>Part XIV. Legal and Judicial Research References</h4>
+<p>The following official resources are recommended for further research.</p>
+<h4>1. Taiwan Ministry of Justice — Laws and Regulations Database</h4>
+<p>Original legislation:</p>
+<p>Condominium Administration Act</p>
+<p><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118</a></p>
+<p>Enforcement Rules:</p>
+<p><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070119">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070119</a></p>
+<h4>2. Judicial Yuan — Judicial Decisions Database</h4>
+<p>Official judicial judgment search:</p>
+<p><a href="https://judgment.judicial.gov.tw/FJUD/default.aspx">https://judgment.judicial.gov.tw/FJUD/default.aspx</a></p>
+<p>The database allows searches by:</p>
+<ul>
+<li>Case number.</li>
+<li>Statutory article.</li>
+<li>Legal keyword.</li>
+<li>Court.</li>
+<li>Decision date.</li>
+</ul>
+<h4>3. Representative Court Decisions Identified in This Research</h4>
+<p>The following case numbers were referenced in the preceding research:</p>
+<ol>
+<li>Supreme Court Civil Judgment No. 92-Tai-Shang-2517.</li>
+<li>Supreme Court Civil Judgment No. 97-Tai-Shang-2347.</li>
+<li>Supreme Court Civil Judgment No. 112-Tai-Shang-1578.</li>
+<li>Taipei District Court Civil Judgment No. 108-Su-705.</li>
+<li>Taipei Summary Court Civil Judgment No. 112-Bei-Jian-1866.</li>
+<li>Kaohsiung Summary Court Civil Judgment No. 112-Xiong-Jian-1837.</li>
+<li>Taichung District Court Civil Judgment No. 111-Su-3318.</li>
+<li>New Taipei District Court Civil Judgment No. 111-Su-1402.</li>
+<li>New Taipei District Court Civil Judgment No. 113-Su-238.</li>
+<li>Tainan District Court Civil Judgment No. 113-Jian-Shang-29.</li>
+</ol>
+<p><strong>Scope and verification note</strong></p>
+<p>This guide covers all 63 articles of the Act and discusses selected representative court decisions.</p>
+<p>It is not an exhaustive compilation of every condominium-related judgment issued in Taiwan since 1995.</p>
+<p>Before relying on any judgment in an actual dispute, verify the original decision, its procedural status, relevant facts, current legislation, enforcement rules, local regulations, and the specific circumstances of the case.</p>
+<hr>
+<h4>Part XV. Recommended Next Step: A Practical Condominium Residents' Rights and Management Handbook</h4>
+<p>The next logical step is to transform this legal research into a practical handbook that condominium residents and management committees can use directly.</p>
+<p>The proposed English-language handbook could include:</p>
+<ol>
+<li>A resident's legal rights and responsibilities checklist.</li>
+<li>A formal complaint form.</li>
+<li>A management committee notification template.</li>
+<li>A Unit Owners' Meeting agenda and resolution template.</li>
+<li>A monthly financial disclosure spreadsheet.</li>
+<li>A secondhand-smoke incident log.</li>
+<li>A water-leak investigation and repair responsibility form.</li>
+<li>A common-area occupation complaint form.</li>
+<li>A management-fee collection notice.</li>
+<li>A major construction approval and inspection checklist.</li>
+<li>A property handover checklist for developers.</li>
+<li>A condominium dispute-resolution procedure.</li>
+</ol>
+<p>The ultimate objective is to make the Condominium Administration Act understandable and usable in everyday residential life, rather than leaving it as a collection of legal provisions that residents consult only after a dispute has become serious.</p>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="釋法與管理.html">Previous: 釋法與管理</a></div>
+<div class="next"></div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+</body>
+</html>
